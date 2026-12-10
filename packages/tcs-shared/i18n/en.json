@@ -1,13 +1,13 @@
 {
   "meta": {
-    "siteName": "Sport Climbing Unit",
-    "siteTagline": "Rock, walls, and sport routes",
+    "siteName": "Sport climbing section",
+    "siteTagline": "Rock climbing, indoor climbing, and sport climbing",
     "motherName": "Tehran Climbing School",
     "motherUrl": "https://climbingschool.ir"
   },
   "nav": {
     "home": "Home",
-    "about": "About the unit",
+    "about": "About the section",
     "disciplines": "Disciplines",
     "courses": "Courses",
     "programs": "Programs & events",
@@ -31,26 +31,26 @@
     "noResults": "No results match this search."
   },
   "home": {
-    "title": "Sport Climbing Unit",
-    "description": "Training and programs for rock climbing, walls, and sport routes within Tehran Climbing School.",
-    "heroTitle": "Sport Climbing Unit",
-    "heroLead": "Responsible training on rock and walls, sport climb programs, and low-impact practice in the mountain environment.",
+    "title": "Sport climbing section",
+    "description": "Training and programs for rock climbing, indoor climbing, and sport climbing within Tehran Climbing School.",
+    "heroTitle": "Sport climbing section",
+    "heroLead": "Responsible training on rock and indoors, sport climbing programs, and low-impact practice in the mountain environment.",
     "ctaCourses": "Courses",
     "ctaPrograms": "Programs & events",
     "ctaDisciplines": "Disciplines",
     "disciplinesHeading": "Three fields of practice",
-    "disciplinesLead": "Natural rock, indoor/outdoor walls, and sport routes — sharing the school’s design and values.",
+    "disciplinesLead": "Natural rock climbing, indoor climbing, and sport climbing — sharing the school’s design and values.",
     "programsHeading": "Training and climb programs",
-    "programsLead": "Beyond courses, this unit designs sport-climbing programs and related events.",
+    "programsLead": "Beyond courses, this section designs sport climbing programs and related events.",
     "valuesHeading": "Values we practice",
     "valuesLead": "We show values through practical examples in programs—not slogans alone.",
     "motherCta": "Back to the mother site"
   },
   "about": {
-    "title": "About the Sport Climbing Unit",
-    "description": "How the sport climbing unit sits within Tehran Climbing School.",
-    "heading": "About this unit",
-    "lead": "This unit is part of Tehran Climbing School: it teaches, designs sport climb programs, and supports shared learning on rock and walls.",
+    "title": "About the Sport climbing section",
+    "description": "How the sport climbing section sits within Tehran Climbing School.",
+    "heading": "About this section",
+    "lead": "This section is part of Tehran Climbing School: it teaches, designs sport climbing programs, and supports shared learning on rock and indoors.",
     "body1": "Visual identity and site paths stay coherent with the mother site, with a warmer, more energetic accent suited to sport climbing.",
     "body2": "Until real details are confirmed, operational facts stay marked as sample content. No outside organizational affiliation is claimed.",
     "instructorsHeading": "Sample instructors",
@@ -58,19 +58,19 @@
   },
   "disciplines": {
     "title": "Disciplines and fields",
-    "description": "Rock climbing, wall/gym climbing, and sport routes.",
+    "description": "Rock climbing, indoor climbing, and sport climbing.",
     "heading": "Disciplines and fields",
-    "lead": "Three core fields for this unit; course and program details live on their own pages.",
+    "lead": "Three core fields for this section; course and program details live on their own pages.",
     "rock": {
       "title": "Rock climbing",
       "body": "Practice and training on natural rock with emphasis on safety, respect for the crag environment, and gradual learning."
     },
     "wall": {
-      "title": "Wall and gym climbing",
-      "body": "Indoor or outdoor wall work for fundamentals, conditioning, and safer practice before outdoor rock."
+      "title": "Indoor climbing",
+      "body": "Indoor or gym wall work for fundamentals, conditioning, and safer practice before outdoor rock."
     },
     "sport": {
-      "title": "Sport climbs",
+      "title": "Sport climbing",
       "body": "Focus on bolted sport routes, lead technique, and risk management on sample training lines."
     }
   },
@@ -91,20 +91,20 @@
   },
   "reports": {
     "title": "Reports",
-    "description": "Sample climb and activity reports for the unit.",
+    "description": "Sample climb and activity reports for the section.",
     "heading": "Reports",
     "lead": "Reports publish after programs finish. Items below illustrate structure only."
   },
   "news": {
     "title": "News",
-    "description": "Sample news and updates for the unit.",
+    "description": "Sample news and updates for the section.",
     "heading": "News",
     "lead": "Until real news is published, only layout and sample items appear."
   },
   "contact": {
     "title": "Contact",
     "description": "Sample contact path until confirmed details are provided.",
-    "heading": "Contact the unit",
+    "heading": "Contact the section",
     "lead": "The form validates in the browser only and is not connected to a live service.",
     "name": "Name",
     "email": "Email",
@@ -139,7 +139,7 @@
     }
   },
   "footer": {
-    "rights": "Sport Climbing Unit — Tehran Climbing School",
+    "rights": "Sport climbing section — Tehran Climbing School",
     "photoCredit": "Hero photo: Polekhab climbing area (site archive; replaceable)",
     "suite": "School suite"
   },

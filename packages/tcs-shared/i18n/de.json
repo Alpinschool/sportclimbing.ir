@@ -1,13 +1,13 @@
 {
   "meta": {
-    "siteName": "Einheit Sportklettern",
-    "siteTagline": "Fels, Wände und Sportrouten",
-    "motherName": "Tehran Climbing School",
+    "siteName": "Fachbereich Sportklettern",
+    "siteTagline": "Felsklettern, Hallenklettern und Sportklettern",
+    "motherName": "Teheraner Bergsteigerschule",
     "motherUrl": "https://climbingschool.ir"
   },
   "nav": {
     "home": "Start",
-    "about": "Über die Einheit",
+    "about": "Über den Fachbereich",
     "disciplines": "Disziplinen",
     "courses": "Kurse",
     "programs": "Programme & Events",
@@ -31,26 +31,26 @@
     "noResults": "Keine Treffer für diese Suche."
   },
   "home": {
-    "title": "Einheit Sportklettern",
-    "description": "Ausbildung und Programme für Felsklettern, Wände und Sportrouten innerhalb der Tehran Climbing School.",
-    "heroTitle": "Einheit Sportklettern",
-    "heroLead": "Verantwortungsvolle Ausbildung an Fels und Wand, Sportkletterprogramme und praxisnahe Umweltachtung.",
+    "title": "Fachbereich Sportklettern",
+    "description": "Ausbildung und Programme für Felsklettern, Hallenklettern und Sportklettern innerhalb der Teheraner Bergsteigerschule.",
+    "heroTitle": "Fachbereich Sportklettern",
+    "heroLead": "Verantwortungsvolle Ausbildung am Fels und in der Halle, Sportkletterprogramme und praxisnahe Umweltachtung.",
     "ctaCourses": "Kurse",
     "ctaPrograms": "Programme & Events",
     "ctaDisciplines": "Disziplinen",
     "disciplinesHeading": "Drei Praxisbereiche",
-    "disciplinesLead": "Naturfels, Indoor-/Outdoor-Wände und Sportrouten — im Design der Schule.",
+    "disciplinesLead": "Felsklettern, Hallenklettern und Sportklettern — im Design der Schule.",
     "programsHeading": "Ausbildung und Tourenprogramme",
-    "programsLead": "Neben Kursen plant diese Einheit Sportkletterprogramme und zugehörige Events.",
+    "programsLead": "Neben Kursen plant dieser Fachbereich Sportkletterprogramme und zugehörige Events.",
     "valuesHeading": "Werte, die wir üben",
     "valuesLead": "Werte zeigen wir mit praktischen Beispielen in Programmen — nicht nur mit Slogans.",
     "motherCta": "Zur Mutterseite"
   },
   "about": {
-    "title": "Über die Einheit Sportklettern",
-    "description": "Einordnung der Sportkletter-Einheit in die Tehran Climbing School.",
-    "heading": "Über diese Einheit",
-    "lead": "Diese Einheit gehört zur Tehran Climbing School: sie bildet aus, plant Sportkletterprogramme und unterstützt gemeinsames Lernen an Fels und Wand.",
+    "title": "Über den Fachbereich Sportklettern",
+    "description": "Einordnung des Fachbereichs Sportklettern in die Teheraner Bergsteigerschule.",
+    "heading": "Über diesen Fachbereich",
+    "lead": "Dieser Fachbereich gehört zur Teheraner Bergsteigerschule: er bildet aus, plant Sportkletterprogramme und unterstützt gemeinsames Lernen am Fels und in der Halle.",
     "body1": "Visuelle Identität und Seitenpfade bleiben kohärent mit der Mutterseite, mit wärmerem, energischerem Akzent fürs Sportklettern.",
     "body2": "Bis echte Angaben bestätigt sind, bleiben Betriebsdaten als Beispiel markiert. Es wird keine externe Organisationszugehörigkeit beansprucht.",
     "instructorsHeading": "Beispiel-Ausbilder",
@@ -58,19 +58,19 @@
   },
   "disciplines": {
     "title": "Disziplinen und Bereiche",
-    "description": "Felsklettern, Wand-/Hallenklettern und Sportrouten.",
+    "description": "Felsklettern, Hallenklettern und Sportklettern.",
     "heading": "Disziplinen und Bereiche",
-    "lead": "Drei Kernbereiche dieser Einheit; Kurs- und Programmdetails stehen auf den jeweiligen Seiten.",
+    "lead": "Drei Kernbereiche dieses Fachbereichs; Kurs- und Programmdetails stehen auf den jeweiligen Seiten.",
     "rock": {
       "title": "Felsklettern",
       "body": "Training am Naturfels mit Fokus auf Sicherheit, Respekt für die Kletterumgebung und schrittweises Lernen."
     },
     "wall": {
-      "title": "Wand- und Hallenklettern",
-      "body": "Arbeit an Indoor- oder Outdoor-Wänden für Grundlagen, Kondition und sichereres Üben vor dem Fels."
+      "title": "Hallenklettern",
+      "body": "Arbeit in der Halle für Grundlagen, Kondition und sichereres Üben vor dem Fels."
     },
     "sport": {
-      "title": "Sportrouten",
+      "title": "Sportklettern",
       "body": "Fokus auf gebolte Sportrouten, Vorstiegstechnik und Risikomanagement an Beispiel-Trainingslinien."
     }
   },
@@ -91,20 +91,20 @@
   },
   "reports": {
     "title": "Berichte",
-    "description": "Beispielberichte zu Touren und Aktivitäten der Einheit.",
+    "description": "Beispielberichte zu Touren und Aktivitäten des Fachbereichs.",
     "heading": "Berichte",
     "lead": "Berichte erscheinen nach abgeschlossenen Programmen. Die Einträge unten zeigen nur die Struktur."
   },
   "news": {
     "title": "News",
-    "description": "Beispiel-News und Updates der Einheit.",
+    "description": "Beispiel-News und Updates des Fachbereichs.",
     "heading": "News",
     "lead": "Bis echte News erscheinen, werden nur Layout und Beispiele gezeigt."
   },
   "contact": {
     "title": "Kontakt",
     "description": "Beispiel-Kontaktweg bis bestätigte Angaben vorliegen.",
-    "heading": "Die Einheit kontaktieren",
+    "heading": "Den Fachbereich kontaktieren",
     "lead": "Das Formular prüft nur im Browser und ist an keinen Live-Dienst angebunden.",
     "name": "Name",
     "email": "E-Mail",
@@ -123,7 +123,7 @@
     },
     "travel": {
       "title": "Reise mit geringem Impact",
-      "example": "Programme prüfen Anreise zum Fels, Parken und Ausrüstung und bevorzugen optionen mit weniger Impact."
+      "example": "Programme prüfen Anreise zum Fels, Parken und Ausrüstung und bevorzugen Optionen mit weniger Impact."
     },
     "access": {
       "title": "Zugänglichkeit und Inklusion",
@@ -139,7 +139,7 @@
     }
   },
   "footer": {
-    "rights": "Einheit Sportklettern — Tehran Climbing School",
+    "rights": "Fachbereich Sportklettern — Teheraner Bergsteigerschule",
     "photoCredit": "Hero-Foto: Klettergebiet Polekhab (Seitenarchiv; austauschbar)",
     "suite": "Schul-Suite"
   },

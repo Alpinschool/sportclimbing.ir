@@ -20,6 +20,8 @@ Backup of pre-rebuild Jekyll site: branch `backup/pre-rebuild-2026-12-10`.
 
 Pages: home, about, disciplines, courses, programs, reports, news, contact, 404 + empty states.
 
+Public label: **بخش صعودهای ورزشی** / Sport climbing section (see Project terminology glossary).
+
 ## Sample content
 
 `src/data/sample.ts` — all marked `sample: true` with UI badges/notices.

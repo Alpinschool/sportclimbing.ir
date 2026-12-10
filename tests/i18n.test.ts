@@ -30,7 +30,7 @@ describe("locale routing", () => {
     expect(localeMeta.de.dir).toBe("ltr");
   });
 
-  it("exposes unit route keys including disciplines", () => {
+  it("exposes section route keys including disciplines", () => {
     expect(routeKeys).toContain("disciplines");
     expect(routeKeys).not.toContain("library");
   });
@@ -45,6 +45,26 @@ describe("translation catalogs", () => {
       expect(messages.nav.disciplines.length).toBeGreaterThan(0);
       expect(messages.sample.badge.length).toBeGreaterThan(0);
       expect(messages.disciplines.rock.title.length).toBeGreaterThan(0);
+    }
+  });
+
+  it("uses glossary structure terms (section / بخش / قسم / Fachbereich)", () => {
+    expect(getMessages("fa").meta.siteName).toBe("بخش صعودهای ورزشی");
+    expect(getMessages("en").meta.siteName).toBe("Sport climbing section");
+    expect(getMessages("ar").meta.siteName).toBe("قسم التسلق الرياضي");
+    expect(getMessages("fr").meta.siteName).toBe("Section d’escalade sportive");
+    expect(getMessages("de").meta.siteName).toBe("Fachbereich Sportklettern");
+    expect(getMessages("fa").disciplines.wall.title).toBe("سنگ‌نوردی داخل سالن");
+    expect(getMessages("fa").disciplines.sport.title).toBe("صعودهای ورزشی");
+    expect(getMessages("ar").meta.motherName).toBe("مدرسة طهران للجبال");
+    expect(getMessages("fr").meta.motherName).toBe("École de montagne de Téhéran");
+    expect(getMessages("de").meta.motherName).toBe("Teheraner Bergsteigerschule");
+  });
+
+  it("avoids rejected structure calques in site titles", () => {
+    for (const locale of locales) {
+      const name = getMessages(locale).meta.siteName;
+      expect(name).not.toMatch(/واحد|Unit\b|وحدة|Unité|Einheit/i);
     }
   });
 });

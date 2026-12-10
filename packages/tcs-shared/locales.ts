@@ -14,7 +14,7 @@ export const localeMeta: Record<
   de: { dir: "ltr", htmlLang: "de", label: "Deutsch", ogLocale: "de_DE" },
 };
 
-/** Route keys for the sport climbing unit; keep stable for language switching. */
+/** Route keys for the sport climbing section; keep stable for language switching. */
 export const routeKeys = [
   "home",
   "about",

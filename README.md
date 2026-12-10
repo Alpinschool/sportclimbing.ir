@@ -1,6 +1,6 @@
-# sportclimbing.ir — Sport Climbing Unit
+# sportclimbing.ir — Sport climbing section
 
-Unit site for **واحد سنگ‌نوردی ورزشی** / Sport Climbing Unit within Tehran Climbing School.
+Site for **بخش صعودهای ورزشی** / Sport climbing section within Tehran Climbing School.
 
 - Stack: Astro (static) + TypeScript + shared kit in `packages/tcs-shared`
 - Locales: `fa` (default at `/`), `en`, `ar`, `fr`, `de`

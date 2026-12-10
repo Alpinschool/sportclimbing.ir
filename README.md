@@ -1,6 +1,6 @@
-# sportclimbing.ir — Sport climbing section
+# sportclimbing.ir — Rock climbing and sport climbing unit
 
-Site for **بخش صعودهای ورزشی** / Sport climbing section within Tehran Climbing School.
+Site for **واحد سنگ‌نوردی و صعود ورزشی** / Rock climbing and sport climbing unit within Tehran Climbing School (مدرسه کوهنوردی تهران).
 
 - Stack: Astro (static) + TypeScript + shared kit in `packages/tcs-shared`
 - Locales: `fa` (default at `/`), `en`, `ar`, `fr`, `de`
@@ -25,4 +25,4 @@ See [`docs/shared-kit.md`](docs/shared-kit.md).
 
 ## Content note
 
-Courses, instructors, dates, prices, contacts, programs, events, and reports are **sample / replaceable** until the owner supplies confirmed data. No outside organizational affiliations are claimed in site copy.
+Course, program, event, report, news, and instructor lists stay empty until the owner supplies confirmed data. No outside organizational affiliations are claimed in site copy.

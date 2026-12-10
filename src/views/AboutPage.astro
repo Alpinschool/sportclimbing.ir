@@ -1,5 +1,4 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { sampleInstructors } from "../data/sample";
 import { getMessages, peerPath, type Locale } from "../lib/i18n";
@@ -21,21 +20,17 @@ const t = getMessages(locale);
       </div>
       <h2 style="margin-top: 2rem">{t.about.instructorsHeading}</h2>
       <p class="tcs-lead">{t.about.instructorsLead}</p>
-      <p class="tcs-notice">{t.sample.notice}</p>
-      <div class="tcs-grid-3">
-        {
-          sampleInstructors.map((person) => (
-            <article class="tcs-card">
-              <div class="item-meta"><SampleBadge t={t} /></div>
-              <h3>{person.names[locale]}</h3>
-              <p class="tcs-lead">{person.roles[locale]}</p>
-            </article>
-          ))
-        }
-      </div>
       {
-        sampleInstructors.length === 0 && (
+        sampleInstructors.length === 0 ? (
           <div class="tcs-status" role="status">{t.states.empty}</div>
+        ) : (
+          <div class="tcs-grid-3">
+            {sampleInstructors.map((person) => (
+              <article class="tcs-card">
+                <h3>{person.names[locale]}</h3>
+              </article>
+            ))}
+          </div>
         )
       }
     </div>

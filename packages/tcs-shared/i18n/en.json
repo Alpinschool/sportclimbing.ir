@@ -1,7 +1,7 @@
 {
   "meta": {
-    "siteName": "Sport climbing unit",
-    "siteTagline": "rock climbing, wall climbing, sport climbs",
+    "siteName": "Rock climbing and sport climbing unit",
+    "siteTagline": "rock climbing, wall climbing and sport climbs",
     "motherName": "Tehran Climbing School",
     "motherUrl": "https://climbingschool.ir"
   },
@@ -19,10 +19,6 @@
     "skip": "Skip to content",
     "language": "Language"
   },
-  "sample": {
-    "badge": "Sample data",
-    "notice": "This page uses clearly marked, replaceable sample content and is not final until confirmed."
-  },
   "states": {
     "loading": "Loading…",
     "empty": "Nothing to show yet.",
@@ -31,116 +27,114 @@
     "noResults": "No results match this search."
   },
   "home": {
-    "title": "Sport climbing unit",
-    "description": "Tehran Climbing School Sport climbing unit: rock climbing, wall climbing, and sport climbs.",
-    "heroTitle": "Sport climbing unit",
-    "heroLead": "A specialized unit of Tehran Climbing School for rock climbing, wall climbing, and sport climbs — training and climb programs; operational details remain sample until confirmed.",
+    "title": "Rock climbing and sport climbing unit",
+    "description": "Tehran Climbing School Rock climbing and sport climbing unit: rock climbing, wall climbing and sport climbs.",
+    "heroTitle": "Rock climbing and sport climbing unit",
+    "heroLead": "A specialized unit of Tehran Climbing School for rock climbing, wall climbing and sport climbs — training and climb programs.",
     "ctaCourses": "Courses",
     "ctaPrograms": "Programs & events",
     "ctaDisciplines": "Disciplines",
     "disciplinesHeading": "Fields of this unit",
-    "disciplinesLead": "rock climbing, wall climbing, sport climbs.",
+    "disciplinesLead": "rock climbing, wall climbing and sport climbs.",
     "programsHeading": "Training and climb programs",
-    "programsLead": "Besides training, the school plans and runs climb programs. Items below remain sample until confirmed.",
+    "programsLead": "Besides training, the school plans and runs notable climbs.",
     "valuesHeading": "School values",
-    "valuesLead": "School values—protecting nature, low-impact travel, inclusion, solidarity, and shared responsibility—are on the mother site.",
+    "valuesLead": "School values—protecting nature, low-impact travel, accessibility, solidarity, and shared responsibility—are on the mother site.",
     "motherCta": "Back to the mother site"
   },
   "about": {
-    "title": "About the Sport climbing unit",
-    "description": "About the Sport climbing unit; school-wide context lives on the mother site.",
+    "title": "About the Rock climbing and sport climbing unit",
+    "description": "About the Rock climbing and sport climbing unit; school-wide context lives on the mother site.",
     "heading": "About this unit",
-    "lead": "This specialized unit focuses on rock climbing, wall climbing, and sport climbs. Read the school’s overall identity on the mother site.",
+    "lead": "This specialized unit focuses on rock climbing, wall climbing and sport climbs. Read the school’s overall identity on the mother site.",
     "body1": "Content here is specific to this unit; shared values, library, and join paths stay on the mother site.",
-    "body2": "Until real details are confirmed, operational facts stay marked as sample. No outside organizational affiliation is claimed.",
-    "instructorsHeading": "Sample instructors",
-    "instructorsLead": "Profiles are sample and replaceable."
+    "body2": "No outside organizational affiliation is claimed.",
+    "instructorsHeading": "Instructors",
+    "instructorsLead": "Instructor profiles will be published when confirmed."
   },
   "disciplines": {
-    "title": "Disciplines",
-    "description": "Sport climbing unit fields: rock climbing, wall climbing, and sport climbs.",
-    "heading": "Disciplines",
-    "lead": "rock climbing, wall climbing, sport climbs. Course and program details live on their own pages.",
+    "title": "Fields and disciplines",
+    "description": "Rock climbing and sport climbing unit fields: rock climbing, wall climbing and sport climbs.",
+    "heading": "Fields and disciplines",
+    "lead": "rock climbing, wall climbing and sport climbs. Course and program details live on their own pages.",
     "rock": {
       "title": "rock climbing",
-      "body": "Sample field note — replaceable."
+      "body": ""
     },
     "wall": {
       "title": "wall climbing",
-      "body": "Sample field note — replaceable."
+      "body": ""
     },
     "sport": {
       "title": "sport climbs",
-      "body": "Sample field note — replaceable."
+      "body": ""
     }
   },
   "courses": {
     "title": "Courses and educational programs",
-    "description": "Sample courses for the Sport climbing unit (replaceable).",
+    "description": "Courses for the Rock climbing and sport climbing unit.",
     "heading": "Courses and educational programs",
-    "lead": "The list below is sample content; level, dates, prices, and capacity are not final."
+    "lead": "The course list will be published when confirmed."
   },
   "programs": {
     "title": "Climb programs and events",
-    "description": "Sample programs and events for the Sport climbing unit.",
+    "description": "Programs and events for the Rock climbing and sport climbing unit.",
     "heading": "Programs and events",
-    "lead": "Climb programs and related events; operational details remain sample until confirmed.",
+    "lead": "Climb programs and related events will be published when confirmed.",
     "howToJoin": "How to join a program",
     "howToJoinBody": "How to join school programs is published on the mother site. Unit-specific calls will appear here when confirmed.",
-    "events": "Sample events"
+    "events": "Events"
   },
   "reports": {
     "title": "Reports",
-    "description": "Sample climb reports for the Sport climbing unit.",
+    "description": "Climb reports for the Rock climbing and sport climbing unit.",
     "heading": "Reports",
-    "lead": "Reports publish after programs finish. Items below illustrate structure only."
+    "lead": "Reports publish after programs finish."
   },
   "news": {
     "title": "News",
-    "description": "Sample news for the Sport climbing unit.",
+    "description": "News for the Rock climbing and sport climbing unit.",
     "heading": "News",
-    "lead": "Until real news is published, only layout and sample items appear."
+    "lead": "News will appear here when published."
   },
   "contact": {
     "title": "Contact",
-    "description": "Sample contact for the Sport climbing unit; school-wide contact is on the mother site.",
+    "description": "Contact for the Rock climbing and sport climbing unit; school-wide contact is on the mother site.",
     "heading": "Contact the unit",
     "lead": "The form validates in the browser only and is not connected to a live service.",
     "name": "Name",
     "email": "Email",
     "message": "Message",
-    "submit": "Submit sample",
+    "submit": "Submit",
     "success": "Accepted locally (real delivery is not enabled yet).",
     "emailError": "Enter a valid email.",
     "required": "This field is required.",
-    "placeholderEmail": "sample@example.com",
-    "placeholderContact": "Real address and phone will appear here after confirmation."
+    "emailHint": ""
   },
   "values": {
     "nature": {
       "title": "Protecting nature",
-      "example": "School values—protecting nature, low-impact travel, inclusion, solidarity, and shared responsibility—are on the mother site."
+      "example": "School values—protecting nature, low-impact travel, accessibility, solidarity, and shared responsibility—are on the mother site."
     },
     "travel": {
-      "title": "Low-impact travel",
-      "example": "School values—protecting nature, low-impact travel, inclusion, solidarity, and shared responsibility—are on the mother site."
+      "title": "Low-impact travel and climbing",
+      "example": "School values—protecting nature, low-impact travel, accessibility, solidarity, and shared responsibility—are on the mother site."
     },
     "access": {
-      "title": "Accessibility and inclusion",
-      "example": "School values—protecting nature, low-impact travel, inclusion, solidarity, and shared responsibility—are on the mother site."
+      "title": "Accessibility",
+      "example": "School values—protecting nature, low-impact travel, accessibility, solidarity, and shared responsibility—are on the mother site."
     },
     "solidarity": {
       "title": "Solidarity and respect",
-      "example": "School values—protecting nature, low-impact travel, inclusion, solidarity, and shared responsibility—are on the mother site."
+      "example": "School values—protecting nature, low-impact travel, accessibility, solidarity, and shared responsibility—are on the mother site."
     },
     "fairness": {
       "title": "Fairness and shared responsibility",
-      "example": "School values—protecting nature, low-impact travel, inclusion, solidarity, and shared responsibility—are on the mother site."
+      "example": "School values—protecting nature, low-impact travel, accessibility, solidarity, and shared responsibility—are on the mother site."
     }
   },
   "footer": {
-    "rights": "Sport climbing unit — Tehran Climbing School",
-    "photoCredit": "Hero photo: site archive sample (replaceable)",
+    "rights": "Rock climbing and sport climbing unit — Tehran Climbing School",
     "suite": "School suite",
     "copyrightAnd": "and",
     "kavehrsName": "Kavehrs.com",
@@ -153,7 +147,7 @@
     "home": "Back home"
   },
   "cross": {
-    "valuesSummary": "School values—protecting nature, low-impact travel, inclusion, solidarity, and shared responsibility—are on the mother site.",
+    "valuesSummary": "School values—protecting nature, low-impact travel, accessibility, solidarity, and shared responsibility—are on the mother site.",
     "valuesLink": "School values and about page",
     "motherProgramsLink": "School climb programs and how to join",
     "motherCoursesLink": "School courses overview",
@@ -162,14 +156,14 @@
     "motherInstructorsLink": "School instructors",
     "motherAboutLink": "About Tehran Climbing School",
     "howToJoinSummary": "Participation conditions are published with school program calls on the mother site.",
-    "contactSummary": "Use the mother site for school-wide contact; this form is only for Sport climbing unit messages and is not connected to a live service.",
+    "contactSummary": "Use the mother site for school-wide contact; this form is only for Rock climbing and sport climbing unit messages and is not connected to a live service.",
     "aboutSchoolSummary": "The school’s overall position, values, and how to join programs are on the mother site.",
-    "alpineBridge": "For mountaineering, ice climbing, dry-tooling, big/long climbs, and mixed climbs, see the Alpine unit.",
-    "alpineDisciplinesLink": "Alpine unit disciplines",
+    "alpineBridge": "For mountaineering, ice climbing, dry-tooling, big/long climbs and mixed climbs, see the Alpine unit.",
+    "alpineDisciplinesLink": "Alpine unit fields",
     "alpineHomeLink": "Alpine unit",
-    "skiBridge": "For mountaineering with skis and skiing, see the Ski mountaineering unit.",
-    "skiHomeLink": "Ski mountaineering unit",
-    "skiDisciplinesLink": "Ski mountaineering unit disciplines",
+    "skiBridge": "For mountaineering with skis and skiing, see the Mountain skiing unit.",
+    "skiHomeLink": "Mountain skiing unit",
+    "skiDisciplinesLink": "Mountain skiing unit fields",
     "openMother": "Read on the mother site",
     "relatedOnMother": "On the mother site"
   }

@@ -43,43 +43,88 @@ describe("translation catalogs", () => {
       expect(messages.meta.siteName.length).toBeGreaterThan(0);
       expect(messages.meta.motherUrl).toBe("https://climbingschool.ir");
       expect(messages.nav.disciplines.length).toBeGreaterThan(0);
-      expect(messages.sample.badge.length).toBeGreaterThan(0);
       expect(messages.disciplines.rock.title.length).toBeGreaterThan(0);
+      expect((messages as { sample?: unknown }).sample).toBeUndefined();
     }
   });
 
-  it("uses brief-wording unit names and fields verbatim", () => {
-    expect(getMessages("fa").meta.siteName).toBe("واحد سنگ‌نوردی ورزشی");
-    expect(getMessages("en").meta.siteName).toBe("Sport climbing unit");
-    expect(getMessages("ar").meta.siteName).toBe("وحدة التسلق الرياضي");
-    expect(getMessages("fr").meta.siteName).toBe("unité d’escalade sportive");
-    expect(getMessages("de").meta.siteName).toBe("Sportkletter-Einheit");
+  it("uses unit-translations.md names and fields verbatim", () => {
+    expect(getMessages("fa").meta.siteName).toBe("واحد سنگ‌نوردی و صعود ورزشی");
+    expect(getMessages("en").meta.siteName).toBe(
+      "Rock climbing and sport climbing unit",
+    );
+    expect(getMessages("ar").meta.siteName).toBe(
+      "وحدة تسلق الصخور والتسلق الرياضي",
+    );
+    expect(getMessages("fr").meta.siteName).toBe(
+      "unité d’escalade et d’escalade sportive",
+    );
+    expect(getMessages("de").meta.siteName).toBe(
+      "Einheit für Felsklettern und Sportklettern",
+    );
     expect(getMessages("fa").disciplines.rock.title).toBe("سنگ‌نوردی");
-    expect(getMessages("fa").disciplines.wall.title).toBe("دیواره");
-    expect(getMessages("fa").disciplines.sport.title).toBe("مسیرهای ورزشی");
-    expect(getMessages("en").disciplines.rock.title).toBe("rock climbing");
+    expect(getMessages("fa").disciplines.wall.title).toBe("دیواره‌نوردی");
+    expect(getMessages("fa").disciplines.sport.title).toBe("صعودهای ورزشی");
     expect(getMessages("en").disciplines.wall.title).toBe("wall climbing");
     expect(getMessages("en").disciplines.sport.title).toBe("sport climbs");
-    expect(getMessages("ar").disciplines.wall.title).toBe("التسلق على الجدار");
-    expect(getMessages("fr").disciplines.sport.title).toBe("voies sportives");
-    expect(getMessages("de").disciplines.sport.title).toBe("Sportrouten");
-    expect(getMessages("en").cross.alpineHomeLink).toBe("Alpine unit");
-    expect(getMessages("en").cross.skiHomeLink).toBe("Ski mountaineering unit");
-    expect(getMessages("fa").meta.motherName).toBe("مدرسه کوهنوردی تهران");
-    expect(getMessages("ar").meta.motherName).toBe("مدرسة طهران للجبال");
-    expect(getMessages("fr").meta.motherName).toBe("École de montagne de Téhéran");
-    expect(getMessages("de").meta.motherName).toBe("Teheraner Bergsteigerschule");
+    expect(getMessages("ar").disciplines.wall.title).toBe("تسلق الجدران");
+    expect(getMessages("fr").disciplines.wall.title).toBe("escalade de paroi");
+    expect(getMessages("de").disciplines.wall.title).toBe("Wandklettern");
+    expect(getMessages("fa").cross.alpineHomeLink).toBe("واحد آلپاین");
+    expect(getMessages("fa").cross.skiHomeLink).toBe("واحد اسکی کوهستان");
+    expect(getMessages("en").cross.skiHomeLink).toBe("Mountain skiing unit");
+    expect(getMessages("de").cross.skiHomeLink).toBe("Bergski-Einheit");
   });
 
-  it("rejects invented glossary section labels and expanded ski fields", () => {
+  it("rejects prior wrong unit labels and sample disclaimers in catalogs", () => {
+    const forbidden = [
+      "بخش صعودهای ورزشی",
+      "Sport climbing section",
+      "قسم التسلق الرياضي",
+      "Fachbereich Sportklettern",
+      "Section d’escalade sportive",
+      "Sport climbing section",
+      "Sport climbing unit",
+      "Sportkletter-Einheit",
+      "دیواره،",
+      "دیواره و",
+      "indoor climbing",
+      "اسکی‌تورینگ",
+      "ski touring",
+      "Ski mountaineering unit",
+      "داده نمونه",
+      "Sample data",
+      "بيانات نموذجية",
+      "Données exemples",
+      "Beispieldaten",
+      "قابل جایگزینی",
+      "replaceable",
+      "قابل للاستبدال",
+      "remplaçable",
+      "austauschbar",
+      "illustrative",
+      "placeholderContact",
+      "placeholderEmail",
+      "(sample)",
+      "(نمونه)",
+      "(نموذج)",
+      "(exemple)",
+      "(Beispiel)",
+      "مربیان نمونه",
+      "Sample instructors",
+      "مدربون نموذجيون",
+    ];
     for (const locale of locales) {
       const messages = getMessages(locale);
-      expect(messages.meta.siteName).not.toMatch(
-        /بخش|section|قسم|Section|Fachbereich/i,
-      );
-      expect(messages.cross.skiBridge).not.toMatch(
-        /اسکی‌تورینگ|ski touring|ski de randonnée|Skitour/i,
-      );
+      const blob = JSON.stringify(messages);
+      expect(messages.meta.siteName).not.toBe("بخش صعودهای ورزشی");
+      expect(messages.meta.siteName).not.toBe("قسم التسلق الرياضي");
+      expect(messages.meta.siteName).not.toBe("Fachbereich Sportklettern");
+      expect(messages.meta.siteName).not.toBe("Section d’escalade sportive");
+      expect(messages.meta.siteName).not.toBe("واحد سنگ‌نوردی ورزشی");
+      for (const bad of forbidden) {
+        expect(blob.includes(bad), `${locale} still has: ${bad}`).toBe(false);
+      }
     }
   });
 });

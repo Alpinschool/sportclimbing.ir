@@ -10,10 +10,10 @@ const t = getMessages(locale);
 const disciplineKeys = ["rock", "wall", "sport"] as const;
 const heroAlt =
   locale === "fa"
-    ? "منظره منطقه سنگ‌نوردی پول‌خواب (تصویر بایگانی نمونه)"
+    ? "تصویر بایگانی نمونه برای صفحهٔ واحد"
     : locale === "ar"
-      ? "منظر منطقة تسلق بول‌خواب (صورة أرشيفية نموذجية)"
-      : "Polekhab climbing area landscape (archive sample image)";
+      ? "صورة أرشيفية نموذجية لصفحة الوحدة"
+      : "Sample archive image for the unit page";
 ---
 <BaseLayout locale={locale} route="home" title={t.home.title} description={t.home.description}>
   <section class="hero" aria-label={t.home.heroTitle}>

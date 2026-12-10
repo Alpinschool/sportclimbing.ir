@@ -4,7 +4,7 @@ Authoritative brief: Project store `docs/site-brief.md`. Shared kit: mother PR `
 
 ## Stack
 
-Astro static → `dist/`, GitHub Pages. `public/CNAME` = `sportclimbing.ir`. `public/.nojekyll` present.
+Astro static → `dist/`, then synced to the **repo root** for legacy GitHub Pages (`main` `/`) so the root `CNAME` (`sportclimbing.ir`) rebinds the custom domain. `public/CNAME` and root `CNAME` stay aligned. `.nojekyll` at root disables Jekyll processing. Actions `Deploy GitHub Pages` still uploads `dist/` for `*.github.io`.
 
 Backup of pre-rebuild Jekyll site: branch `backup/pre-rebuild-2026-12-10`.
 

@@ -17,6 +17,8 @@ npm test
 npm run build && npm run preview
 ```
 
+`npm run build` also syncs `dist/` into the **repo root** (`postbuild`) so GitHub Pages can keep serving from branch `main` / `/` with a root `CNAME` (`sportclimbing.ir`). Commit those published files with content changes.
+
 ## Shared design system / i18n
 
 See [`docs/shared-kit.md`](docs/shared-kit.md).

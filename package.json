@@ -9,6 +9,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "postbuild": "node scripts/sync-published.mjs",
+    "sync:published": "node scripts/sync-published.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "test": "vitest run",

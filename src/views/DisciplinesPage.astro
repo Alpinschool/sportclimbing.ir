@@ -16,7 +16,7 @@ const keys = ["rock", "wall", "sport"] as const;
           keys.map((key) => (
             <article class="tcs-card discipline-card">
               <h2>{t.disciplines[key].title}</h2>
-              <p class="tcs-lead">{t.disciplines[key].body}</p>
+              {t.disciplines[key].body ? <p class="tcs-lead">{t.disciplines[key].body}</p> : null}
             </article>
           ))
         }

@@ -1,6 +1,6 @@
 # sportclimbing.ir architecture
 
-Authoritative brief: Project store `docs/site-brief.md`. Shared kit: mother PR `packages/tcs-shared` (copied here).
+Authoritative brief: Project store `docs/site-brief-fa.md` (Persian original). Shared kit: `packages/tcs-shared`. Unit wording: Project store `internal/unit-translations.md`.
 
 ## Stack
 
@@ -20,8 +20,8 @@ Backup of pre-rebuild Jekyll site: branch `backup/pre-rebuild-2026-12-10`.
 
 Pages: home, about, disciplines, courses, programs, reports, news, contact, 404 + empty states.
 
-Public label: **بخش صعودهای ورزشی** / Sport climbing section (see Project terminology glossary).
+Public label: **واحد سنگ‌نوردی و صعود ورزشی** / Rock climbing and sport climbing unit. Fields: سنگ‌نوردی، دیواره‌نوردی و صعودهای ورزشی.
 
-## Sample content
+## Content lists
 
-`src/data/sample.ts` — all marked `sample: true` with UI badges/notices.
+`src/data/sample.ts` holds empty arrays until confirmed entries are provided. No sample badges or disclaimer notices are shown in the UI.

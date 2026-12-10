@@ -1,5 +1,4 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { sampleEvents, samplePrograms } from "../data/sample";
 import { getMessages, localePath, peerPath, type Locale } from "../lib/i18n";
@@ -12,7 +11,6 @@ const t = getMessages(locale);
     <div class="tcs-container">
       <h1>{t.programs.heading}</h1>
       <p class="tcs-lead">{t.programs.lead}</p>
-      <p class="tcs-notice">{t.sample.notice}</p>
       {
         samplePrograms.length === 0 ? (
           <div class="tcs-status" role="status">{t.states.empty}</div>
@@ -20,9 +18,7 @@ const t = getMessages(locale);
           <div class="tcs-grid-3">
             {samplePrograms.map((program) => (
               <article class="tcs-card">
-                <div class="item-meta"><SampleBadge t={t} /></div>
                 <h2>{program.titles[locale]}</h2>
-                <p class="tcs-lead">{program.dates[locale]}</p>
               </article>
             ))}
           </div>
@@ -36,9 +32,7 @@ const t = getMessages(locale);
           <div class="tcs-grid-3">
             {sampleEvents.map((event) => (
               <article class="tcs-card">
-                <div class="item-meta"><SampleBadge t={t} /></div>
                 <h3>{event.titles[locale]}</h3>
-                <p class="tcs-lead">{event.dates[locale]}</p>
               </article>
             ))}
           </div>

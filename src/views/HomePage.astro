@@ -8,12 +8,7 @@ interface Props {
 const { locale } = Astro.props;
 const t = getMessages(locale);
 const disciplineKeys = ["rock", "wall", "sport"] as const;
-const heroAlt =
-  locale === "fa"
-    ? "تصویر بایگانی نمونه برای صفحهٔ واحد"
-    : locale === "ar"
-      ? "صورة أرشيفية نموذجية لصفحة الوحدة"
-      : "Sample archive image for the unit page";
+const heroAlt = t.meta.siteName;
 ---
 <BaseLayout locale={locale} route="home" title={t.home.title} description={t.home.description}>
   <section class="hero" aria-label={t.home.heroTitle}>
@@ -49,7 +44,7 @@ const heroAlt =
           disciplineKeys.map((key) => (
             <article class="tcs-card discipline-card">
               <h3>{t.disciplines[key].title}</h3>
-              <p class="tcs-lead">{t.disciplines[key].body}</p>
+              {t.disciplines[key].body ? <p class="tcs-lead">{t.disciplines[key].body}</p> : null}
             </article>
           ))
         }

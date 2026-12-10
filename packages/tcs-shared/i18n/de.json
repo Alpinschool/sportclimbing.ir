@@ -1,7 +1,7 @@
 {
   "meta": {
-    "siteName": "Sportkletter-Einheit",
-    "siteTagline": "Felsklettern, Hallenklettern, Sportrouten",
+    "siteName": "Einheit für Felsklettern und Sportklettern",
+    "siteTagline": "Felsklettern, Wandklettern und Sportklettern",
     "motherName": "Teheraner Bergsteigerschule",
     "motherUrl": "https://climbingschool.ir"
   },
@@ -19,10 +19,6 @@
     "skip": "Zum Inhalt springen",
     "language": "Sprache"
   },
-  "sample": {
-    "badge": "Beispieldaten",
-    "notice": "Diese Seite nutzt klar markierte, austauschbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
-  },
   "states": {
     "loading": "Wird geladen…",
     "empty": "Noch nichts anzuzeigen.",
@@ -31,116 +27,115 @@
     "noResults": "Keine Treffer für diese Suche."
   },
   "home": {
-    "title": "Sportkletter-Einheit",
-    "description": "Sportkletter-Einheit der Teheraner Bergsteigerschule: Felsklettern, Hallenklettern und Sportrouten.",
-    "heroTitle": "Sportkletter-Einheit",
-    "heroLead": "Eine spezialisierte Einheit der Teheraner Bergsteigerschule für Felsklettern, Hallenklettern und Sportrouten — Ausbildung und Tourenprogramme; Betriebsdetails bleiben bis zur Bestätigung Beispiele.",
+    "title": "Einheit für Felsklettern und Sportklettern",
+    "description": "Einheit für Felsklettern und Sportklettern der Teheraner Bergsteigerschule: Felsklettern, Wandklettern und Sportklettern.",
+    "heroTitle": "Einheit für Felsklettern und Sportklettern",
+    "heroLead": "Eine spezialisierte Einheit der Teheraner Bergsteigerschule für Felsklettern, Wandklettern und Sportklettern — Ausbildung und Tourenprogramme.",
     "ctaCourses": "Kurse",
     "ctaPrograms": "Programme & Events",
     "ctaDisciplines": "Disziplinen",
     "disciplinesHeading": "Bereiche dieser Einheit",
-    "disciplinesLead": "Felsklettern, Hallenklettern, Sportrouten.",
+    "disciplinesLead": "Felsklettern, Wandklettern und Sportklettern.",
     "programsHeading": "Ausbildung und Tourenprogramme",
-    "programsLead": "Neben der Ausbildung plant und führt die Schule Tourenprogramme durch. Die Einträge unten bleiben bis zur Bestätigung Beispiele.",
+    "programsLead": "Neben der Ausbildung plant und führt die Schule bedeutende Touren durch.",
     "valuesHeading": "Werte der Schule",
-    "valuesLead": "Schulwerte — Natur schützen, Reise mit geringem Impact, Inklusion, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite.",
+    "valuesLead": "Schulwerte — Natur schützen, Reise mit geringem Impact, Zugänglichkeit, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite.",
     "motherCta": "Zur Mutterseite"
   },
   "about": {
-    "title": "Über die Sportkletter-Einheit",
-    "description": "Über die Sportkletter-Einheit; schulweiter Kontext auf der Mutterseite.",
+    "title": "Über die Einheit für Felsklettern und Sportklettern",
+    "description": "Über die Einheit für Felsklettern und Sportklettern; schulweiter Kontext auf der Mutterseite.",
     "heading": "Über diese Einheit",
-    "lead": "Diese spezialisierte Einheit konzentriert sich auf Felsklettern, Hallenklettern und Sportrouten. Die Gesamtidentität der Schule steht auf der Mutterseite.",
+    "lead": "Diese spezialisierte Einheit konzentriert sich auf Felsklettern, Wandklettern und Sportklettern. Die Gesamtidentität der Schule steht auf der Mutterseite.",
     "body1": "Inhalte hier sind einheitspezifisch; gemeinsame Werte, Bibliothek und Zugangswege bleiben auf der Mutterseite.",
-    "body2": "Bis zur Bestätigung bleiben Betriebsdaten Beispiele. Keine externe Organisationszugehörigkeit wird beansprucht.",
-    "instructorsHeading": "Beispiel-Ausbilder",
-    "instructorsLead": "Profile sind Beispiele und austauschbar."
+    "body2": "Keine externe Organisationszugehörigkeit wird beansprucht.",
+    "instructorsHeading": "Ausbilder",
+    "instructorsLead": "Profile erscheinen, sobald die Angaben bestätigt sind."
   },
   "disciplines": {
-    "title": "Disziplinen",
-    "description": "Bereiche der Sportkletter-Einheit: Felsklettern, Hallenklettern und Sportrouten.",
-    "heading": "Disziplinen",
-    "lead": "Felsklettern, Hallenklettern, Sportrouten. Kurs- und Programmdetails stehen auf den jeweiligen Seiten.",
+    "title": "Bereiche und Disziplinen",
+    "description": "Bereiche der Einheit für Felsklettern und Sportklettern: Felsklettern, Wandklettern und Sportklettern.",
+    "heading": "Bereiche und Disziplinen",
+    "lead": "Felsklettern, Wandklettern und Sportklettern. Kurs- und Programmdetails stehen auf den jeweiligen Seiten.",
     "rock": {
       "title": "Felsklettern",
-      "body": "Beispielnotiz zu diesem Bereich — austauschbar."
+      "body": ""
     },
     "wall": {
-      "title": "Hallenklettern",
-      "body": "Beispielnotiz zu diesem Bereich — austauschbar."
+      "title": "Wandklettern",
+      "body": ""
     },
     "sport": {
-      "title": "Sportrouten",
-      "body": "Beispielnotiz zu diesem Bereich — austauschbar."
+      "title": "Sportklettern",
+      "body": ""
     }
   },
   "courses": {
     "title": "Kurse und Ausbildungsprogramme",
-    "description": "Beispielkurse der Sportkletter-Einheit (austauschbar).",
+    "description": "Kurse der Einheit für Felsklettern und Sportklettern.",
     "heading": "Kurse und Ausbildungsprogramme",
-    "lead": "Die Liste unten ist beispielhaft; Niveau, Termine, Preise und Kapazität sind nicht endgültig."
+    "lead": "Die Kursliste erscheint, sobald die Angaben bestätigt sind."
   },
   "programs": {
     "title": "Tourenprogramme und Events",
-    "description": "Beispielprogramme und Events der Sportkletter-Einheit.",
+    "description": "Programme und Events der Einheit für Felsklettern und Sportklettern.",
     "heading": "Programme und Events",
-    "lead": "Tourenprogramme und zugehörige Events; Betriebsdetails bleiben bis zur Bestätigung Beispiele.",
+    "lead": "Tourenprogramme und zugehörige Events erscheinen, sobald die Angaben bestätigt sind.",
     "howToJoin": "So nehmen Sie an einem Programm teil",
     "howToJoinBody": "Anmeldung zu Schulprogrammen erscheint auf der Mutterseite. Einheitsbezogene Aufrufe folgen hier nach Bestätigung.",
-    "events": "Beispiel-Events"
+    "events": "Events"
   },
   "reports": {
     "title": "Berichte",
-    "description": "Beispiel-Tourberichte der Sportkletter-Einheit.",
+    "description": "Tourberichte der Einheit für Felsklettern und Sportklettern.",
     "heading": "Berichte",
-    "lead": "Berichte erscheinen nach abgeschlossenen Programmen. Die Einträge unten zeigen nur die Struktur."
+    "lead": "Berichte erscheinen nach abgeschlossenen Programmen."
   },
   "news": {
     "title": "News",
-    "description": "Beispiel-News der Sportkletter-Einheit.",
+    "description": "News der Einheit für Felsklettern und Sportklettern.",
     "heading": "News",
-    "lead": "Bis echte News erscheinen, werden nur Layout und Beispiele gezeigt."
+    "lead": "News erscheinen hier, sobald sie veröffentlicht sind."
   },
   "contact": {
     "title": "Kontakt",
-    "description": "Beispielkontakt der Einheit; Schulkontakt auf der Mutterseite.",
+    "description": "Kontakt der Einheit; Schulkontakt auf der Mutterseite.",
     "heading": "Die Einheit kontaktieren",
     "lead": "Das Formular prüft nur im Browser und ist an keinen Live-Dienst angebunden.",
     "name": "Name",
     "email": "E-Mail",
     "message": "Nachricht",
-    "submit": "Beispiel senden",
+    "submit": "Senden",
     "success": "Lokal akzeptiert (echte Zustellung ist noch nicht aktiv).",
     "emailError": "Geben Sie eine gültige E-Mail ein.",
     "required": "Dieses Feld ist erforderlich.",
-    "placeholderEmail": "sample@example.com",
-    "placeholderContact": "Echte Adresse und Telefon erscheinen hier nach Bestätigung."
+    "emailHint": ""
   },
+
   "values": {
     "nature": {
       "title": "Natur schützen",
-      "example": "Schulwerte — Natur schützen, Reise mit geringem Impact, Inklusion, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite."
+      "example": "Schulwerte — Natur schützen, Reise mit geringem Impact, Zugänglichkeit, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite."
     },
     "travel": {
-      "title": "Reise mit geringem Impact",
-      "example": "Schulwerte — Natur schützen, Reise mit geringem Impact, Inklusion, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite."
+      "title": "Reise und Tour mit geringem Impact",
+      "example": "Schulwerte — Natur schützen, Reise mit geringem Impact, Zugänglichkeit, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite."
     },
     "access": {
-      "title": "Zugänglichkeit und Inklusion",
-      "example": "Schulwerte — Natur schützen, Reise mit geringem Impact, Inklusion, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite."
+      "title": "Zugänglichkeit",
+      "example": "Schulwerte — Natur schützen, Reise mit geringem Impact, Zugänglichkeit, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite."
     },
     "solidarity": {
       "title": "Solidarität und Respekt",
-      "example": "Schulwerte — Natur schützen, Reise mit geringem Impact, Inklusion, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite."
+      "example": "Schulwerte — Natur schützen, Reise mit geringem Impact, Zugänglichkeit, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite."
     },
     "fairness": {
       "title": "Fairness und gemeinsame Verantwortung",
-      "example": "Schulwerte — Natur schützen, Reise mit geringem Impact, Inklusion, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite."
+      "example": "Schulwerte — Natur schützen, Reise mit geringem Impact, Zugänglichkeit, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite."
     }
   },
   "footer": {
-    "rights": "Sportkletter-Einheit — Teheraner Bergsteigerschule",
-    "photoCredit": "Hero-Foto: Beispielarchiv der Seite (austauschbar)",
+    "rights": "Einheit für Felsklettern und Sportklettern — Teheraner Bergsteigerschule",
     "suite": "Schul-Suite",
     "copyrightAnd": "und",
     "kavehrsName": "Kavehrs.com",
@@ -153,7 +148,7 @@
     "home": "Zur Startseite"
   },
   "cross": {
-    "valuesSummary": "Schulwerte — Natur schützen, Reise mit geringem Impact, Inklusion, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite.",
+    "valuesSummary": "Schulwerte — Natur schützen, Reise mit geringem Impact, Zugänglichkeit, Solidarität und gemeinsame Verantwortung — stehen auf der Mutterseite.",
     "valuesLink": "Werte und Über uns der Schule",
     "motherProgramsLink": "Tourenprogramme der Schule und Anmeldung",
     "motherCoursesLink": "Überblick Schulkurse",
@@ -162,14 +157,14 @@
     "motherInstructorsLink": "Ausbilder der Schule",
     "motherAboutLink": "Über die Teheraner Bergsteigerschule",
     "howToJoinSummary": "Teilnahmebedingungen erscheinen mit den Programmaufrufen auf der Mutterseite.",
-    "contactSummary": "Für den allgemeinen Schulkontakt die Mutterseite nutzen; dieses Formular gilt nur für die Sportkletter-Einheit und ist nicht an einen Live-Dienst angebunden.",
+    "contactSummary": "Für den allgemeinen Schulkontakt die Mutterseite nutzen; dieses Formular gilt nur für die Einheit für Felsklettern und Sportklettern und ist nicht an einen Live-Dienst angebunden.",
     "aboutSchoolSummary": "Gesamtposition der Schule, Werte und Zugang zu Programmen stehen auf der Mutterseite.",
     "alpineBridge": "Für Bergsteigen, Eisklettern, Drytooling, große / lange Touren und Mixedklettern siehe die Alpin-Einheit.",
-    "alpineDisciplinesLink": "Disziplinen der Alpin-Einheit",
+    "alpineDisciplinesLink": "Bereiche der Alpin-Einheit",
     "alpineHomeLink": "Alpin-Einheit",
-    "skiBridge": "Für Bergsteigen mit Ski und Skifahren siehe die Skibergsteigen-Einheit.",
-    "skiHomeLink": "Skibergsteigen-Einheit",
-    "skiDisciplinesLink": "Disziplinen der Skibergsteigen-Einheit",
+    "skiBridge": "Für Bergsteigen mit Ski und Skifahren siehe die Bergski-Einheit.",
+    "skiHomeLink": "Bergski-Einheit",
+    "skiDisciplinesLink": "Bereiche der Bergski-Einheit",
     "openMother": "Auf der Mutterseite lesen",
     "relatedOnMother": "Auf der Mutterseite"
   }

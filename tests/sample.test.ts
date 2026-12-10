@@ -5,25 +5,16 @@ import {
   sampleNews,
   samplePrograms,
   sampleReports,
+  sampleInstructors,
 } from "../src/data/sample";
 
-describe("sample content markers", () => {
-  it("marks every course as sample", () => {
-    expect(sampleCourses.length).toBeGreaterThan(0);
-    for (const course of sampleCourses) {
-      expect(course.sample).toBe(true);
-      expect(course.titles.en.toLowerCase()).toMatch(/sample|exemple|beispiel|نموذج|نمونه/);
-    }
-  });
-
-  it("marks programs, events, reports, and news as sample", () => {
-    for (const item of [
-      ...samplePrograms,
-      ...sampleEvents,
-      ...sampleReports,
-      ...sampleNews,
-    ]) {
-      expect(item.sample).toBe(true);
-    }
+describe("content lists", () => {
+  it("keeps course/program/event/report/news/instructor lists empty until confirmed", () => {
+    expect(sampleCourses).toEqual([]);
+    expect(samplePrograms).toEqual([]);
+    expect(sampleEvents).toEqual([]);
+    expect(sampleReports).toEqual([]);
+    expect(sampleNews).toEqual([]);
+    expect(sampleInstructors).toEqual([]);
   });
 });

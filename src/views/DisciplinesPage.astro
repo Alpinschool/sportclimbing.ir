@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { getMessages, localePath, type Locale } from "../lib/i18n";
+import { getMessages, localePath, peerPath, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
@@ -21,9 +21,15 @@ const keys = ["rock", "wall", "sport"] as const;
           ))
         }
       </div>
+      <h2 style="margin-top: 2rem">{t.cross.relatedOnMother}</h2>
+      <p class="tcs-lead">{t.cross.alpineBridge}</p>
+      <p class="tcs-lead">{t.cross.skiBridge}</p>
       <div class="hero-actions" style="margin-top: 1.5rem">
         <a class="tcs-btn tcs-btn-primary" href={localePath(locale, "courses")}>{t.nav.courses}</a>
         <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "programs")}>{t.nav.programs}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={peerPath("alpine", locale, "disciplines")}>{t.cross.alpineDisciplinesLink}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={peerPath("ski", locale, "disciplines")}>{t.cross.skiDisciplinesLink}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={peerPath("mother", locale, "courses")}>{t.cross.motherCoursesLink}</a>
       </div>
     </div>
   </section>

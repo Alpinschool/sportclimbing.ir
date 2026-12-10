@@ -1,5 +1,5 @@
 ---
-import { getMessages, localePath, type Locale } from "../lib/i18n";
+import { getMessages, localePath, peerPath, type Locale } from "../lib/i18n";
 interface Props {
   locale: Locale;
 }
@@ -17,13 +17,19 @@ const year = new Date().getFullYear();
       <p class="label">{t.footer.suite}</p>
       <ul>
         <li>
-          <a href={t.meta.motherUrl} rel="noopener noreferrer">{t.meta.motherName}</a>
+          <a href={peerPath("mother", locale, "home")}>{t.meta.motherName}</a>
         </li>
         <li>
-          <a href="https://logbook.rocks" rel="noopener noreferrer">logbook.rocks</a>
+          <a href={peerPath("mother", locale, "about")}>{t.cross.motherAboutLink}</a>
         </li>
         <li>
-          <a href="https://skibergsteigen.ir" rel="noopener noreferrer">skibergsteigen.ir</a>
+          <a href={peerPath("mother", locale, "library")}>{t.cross.motherLibraryLink}</a>
+        </li>
+        <li>
+          <a href={peerPath("alpine", locale, "home")}>{t.cross.alpineHomeLink}</a>
+        </li>
+        <li>
+          <a href={peerPath("ski", locale, "home")}>{t.cross.skiHomeLink}</a>
         </li>
       </ul>
     </div>
@@ -32,7 +38,9 @@ const year = new Date().getFullYear();
       <p class="muted small">
         <a href={localePath(locale, "contact")}>{t.nav.contact}</a>
         ·
-        <a href={t.meta.motherUrl} rel="noopener noreferrer">{t.nav.mother}</a>
+        <a href={peerPath("mother", locale, "contact")}>{t.cross.motherContactLink}</a>
+        ·
+        <a href={peerPath("mother", locale, "home")}>{t.nav.mother}</a>
       </p>
       <p class="muted small">{t.footer.photoCredit}</p>
     </div>

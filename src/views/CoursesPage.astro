@@ -2,7 +2,7 @@
 import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { sampleCourses } from "../data/sample";
-import { getMessages, type Locale } from "../lib/i18n";
+import { getMessages, peerPath, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
@@ -28,6 +28,8 @@ const t = getMessages(locale);
           </div>
         )
       }
+      <p class="tcs-lead" style="margin-top: 1.5rem">{t.cross.relatedOnMother}</p>
+      <a class="tcs-btn tcs-btn-ghost" href={peerPath("mother", locale, "courses")}>{t.cross.motherCoursesLink}</a>
     </div>
   </section>
 </BaseLayout>

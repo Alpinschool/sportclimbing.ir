@@ -11,3 +11,11 @@ export {
   type RouteKey,
 } from "../../packages/tcs-shared/locales";
 export { getMessages, tReplace, type Messages } from "../../packages/tcs-shared/i18n";
+export {
+  expectedCrossSiteUrls,
+  peerHasRoute,
+  peerPath,
+  siteOrigins,
+  siteRoutes,
+  type SiteId,
+} from "../../packages/tcs-shared/sites";

@@ -30,7 +30,7 @@ describe("locale routing", () => {
     expect(localeMeta.de.dir).toBe("ltr");
   });
 
-  it("exposes section route keys including disciplines", () => {
+  it("exposes unit route keys including disciplines", () => {
     expect(routeKeys).toContain("disciplines");
     expect(routeKeys).not.toContain("library");
   });
@@ -48,23 +48,38 @@ describe("translation catalogs", () => {
     }
   });
 
-  it("uses glossary structure terms (section / بخش / قسم / Fachbereich)", () => {
-    expect(getMessages("fa").meta.siteName).toBe("بخش صعودهای ورزشی");
-    expect(getMessages("en").meta.siteName).toBe("Sport climbing section");
-    expect(getMessages("ar").meta.siteName).toBe("قسم التسلق الرياضي");
-    expect(getMessages("fr").meta.siteName).toBe("Section d’escalade sportive");
-    expect(getMessages("de").meta.siteName).toBe("Fachbereich Sportklettern");
-    expect(getMessages("fa").disciplines.wall.title).toBe("سنگ‌نوردی داخل سالن");
-    expect(getMessages("fa").disciplines.sport.title).toBe("صعودهای ورزشی");
+  it("uses brief-wording unit names and fields verbatim", () => {
+    expect(getMessages("fa").meta.siteName).toBe("واحد سنگ‌نوردی ورزشی");
+    expect(getMessages("en").meta.siteName).toBe("Sport climbing unit");
+    expect(getMessages("ar").meta.siteName).toBe("وحدة التسلق الرياضي");
+    expect(getMessages("fr").meta.siteName).toBe("unité d’escalade sportive");
+    expect(getMessages("de").meta.siteName).toBe("Sportkletter-Einheit");
+    expect(getMessages("fa").disciplines.rock.title).toBe("سنگ‌نوردی");
+    expect(getMessages("fa").disciplines.wall.title).toBe("دیواره");
+    expect(getMessages("fa").disciplines.sport.title).toBe("مسیرهای ورزشی");
+    expect(getMessages("en").disciplines.rock.title).toBe("rock climbing");
+    expect(getMessages("en").disciplines.wall.title).toBe("wall climbing");
+    expect(getMessages("en").disciplines.sport.title).toBe("sport climbs");
+    expect(getMessages("ar").disciplines.wall.title).toBe("التسلق على الجدار");
+    expect(getMessages("fr").disciplines.sport.title).toBe("voies sportives");
+    expect(getMessages("de").disciplines.sport.title).toBe("Sportrouten");
+    expect(getMessages("en").cross.alpineHomeLink).toBe("Alpine unit");
+    expect(getMessages("en").cross.skiHomeLink).toBe("Ski mountaineering unit");
+    expect(getMessages("fa").meta.motherName).toBe("مدرسه کوهنوردی تهران");
     expect(getMessages("ar").meta.motherName).toBe("مدرسة طهران للجبال");
     expect(getMessages("fr").meta.motherName).toBe("École de montagne de Téhéran");
     expect(getMessages("de").meta.motherName).toBe("Teheraner Bergsteigerschule");
   });
 
-  it("avoids rejected structure calques in site titles", () => {
+  it("rejects invented glossary section labels and expanded ski fields", () => {
     for (const locale of locales) {
-      const name = getMessages(locale).meta.siteName;
-      expect(name).not.toMatch(/واحد|Unit\b|وحدة|Unité|Einheit/i);
+      const messages = getMessages(locale);
+      expect(messages.meta.siteName).not.toMatch(
+        /بخش|section|قسم|Section|Fachbereich/i,
+      );
+      expect(messages.cross.skiBridge).not.toMatch(
+        /اسکی‌تورینگ|ski touring|ski de randonnée|Skitour/i,
+      );
     }
   });
 });

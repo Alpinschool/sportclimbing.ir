@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "siteName": "Unité d’escalade sportive",
+    "siteTagline": "Rocher, murs et voies sportives",
+    "motherName": "École d’escalade de Téhéran",
+    "motherUrl": "https://climbingschool.ir"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos de l’unité",
+    "disciplines": "Disciplines",
+    "courses": "Cours",
+    "programs": "Programmes et événements",
+    "reports": "Comptes rendus",
+    "news": "Actualités",
+    "contact": "Contact",
+    "mother": "Site mère",
+    "menu": "Menu",
+    "skip": "Aller au contenu",
+    "language": "Langue"
+  },
+  "sample": {
+    "badge": "Données exemples",
+    "notice": "Cette section utilise un contenu exemple clairement marqué et remplaçable ; il n’est pas définitif tant qu’il n’est pas confirmé."
+  },
+  "states": {
+    "loading": "Chargement…",
+    "empty": "Rien à afficher pour le moment.",
+    "error": "Échec du chargement.",
+    "retry": "Réessayer",
+    "noResults": "Aucun résultat pour cette recherche."
+  },
+  "home": {
+    "title": "Unité d’escalade sportive",
+    "description": "Formation et programmes d’escalade sur rocher, murs et voies sportives au sein de l’École d’escalade de Téhéran.",
+    "heroTitle": "Unité d’escalade sportive",
+    "heroLead": "Formation responsable sur rocher et murs, programmes d’escalade sportive et pratique à faible impact en montagne.",
+    "ctaCourses": "Cours",
+    "ctaPrograms": "Programmes et événements",
+    "ctaDisciplines": "Disciplines",
+    "disciplinesHeading": "Trois domaines de pratique",
+    "disciplinesLead": "Rocher naturel, murs et voies sportives — en cohérence avec l’école.",
+    "programsHeading": "Formation et programmes de course",
+    "programsLead": "Au-delà des cours, cette unité conçoit des programmes et événements liés à l’escalade sportive.",
+    "valuesHeading": "Valeurs que nous pratiquons",
+    "valuesLead": "Nous illustrons les valeurs par des exemples concrets dans les programmes, pas seulement par des slogans.",
+    "motherCta": "Retour au site mère"
+  },
+  "about": {
+    "title": "À propos de l’unité d’escalade sportive",
+    "description": "Place de l’unité d’escalade sportive dans l’École d’escalade de Téhéran.",
+    "heading": "À propos de cette unité",
+    "lead": "Cette unité fait partie de l’École d’escalade de Téhéran : elle forme, conçoit des programmes sportifs et soutient l’apprentissage collectif sur rocher et murs.",
+    "body1": "L’identité visuelle et les parcours du site restent cohérents avec le site mère, avec un accent plus chaud et énergique adapté à l’escalade sportive.",
+    "body2": "Tant que les détails réels ne sont pas confirmés, les faits opérationnels restent marqués comme exemples. Aucune affiliation organisationnelle externe n’est revendiquée.",
+    "instructorsHeading": "Encadrants exemples",
+    "instructorsLead": "Les profils sont des exemples remplaçables."
+  },
+  "disciplines": {
+    "title": "Disciplines et domaines",
+    "description": "Escalade sur rocher, mur/salle et voies sportives.",
+    "heading": "Disciplines et domaines",
+    "lead": "Trois domaines centraux de cette unité ; les détails des cours et programmes sont sur leurs pages.",
+    "rock": {
+      "title": "Escalade sur rocher",
+      "body": "Pratique et formation sur rocher naturel, avec sécurité, respect de l’environnement de falaise et apprentissage progressif."
+    },
+    "wall": {
+      "title": "Mur et salle",
+      "body": "Travail sur mur indoor ou outdoor pour les bases, la condition et une pratique plus sûre avant le rocher."
+    },
+    "sport": {
+      "title": "Voies sportives",
+      "body": "Focus sur les voies sportives équipées, la technique de tête et la gestion du risque sur des lignes d’entraînement exemples."
+    }
+  },
+  "courses": {
+    "title": "Cours et programmes éducatifs",
+    "description": "Cours d’escalade sportive exemples (remplaçables).",
+    "heading": "Cours et programmes éducatifs",
+    "lead": "La liste ci-dessous est un exemple ; niveau, dates, prix et capacité ne sont pas définitifs."
+  },
+  "programs": {
+    "title": "Programmes de course et événements",
+    "description": "Programmes et événements d’escalade sportive exemples.",
+    "heading": "Programmes et événements",
+    "lead": "Programmes de course et événements liés ; les détails opérationnels restent exemples jusqu’à confirmation.",
+    "howToJoin": "Comment rejoindre un programme",
+    "howToJoinBody": "Lorsqu’un appel réel sera publié, les prérequis, le niveau technique et la capacité apparaîtront ici. Pour l’instant seul un chemin de contact exemple est montré.",
+    "events": "Événements exemples"
+  },
+  "reports": {
+    "title": "Comptes rendus",
+    "description": "Comptes rendus exemples d’ascensions et d’activités de l’unité.",
+    "heading": "Comptes rendus",
+    "lead": "Les comptes rendus sont publiés après les programmes. Les éléments ci-dessous illustrent seulement la structure."
+  },
+  "news": {
+    "title": "Actualités",
+    "description": "Actualités et mises à jour exemples de l’unité.",
+    "heading": "Actualités",
+    "lead": "Tant que de vraies actualités ne sont pas publiées, seuls la mise en page et des éléments exemples apparaissent."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Chemin de contact exemple jusqu’à confirmation des détails.",
+    "heading": "Contacter l’unité",
+    "lead": "Le formulaire ne valide que côté navigateur et n’est relié à aucun service réel.",
+    "name": "Nom",
+    "email": "E-mail",
+    "message": "Message",
+    "submit": "Envoyer (exemple)",
+    "success": "Accepté localement (l’envoi réel n’est pas encore activé).",
+    "emailError": "Saisissez un e-mail valide.",
+    "required": "Ce champ est obligatoire.",
+    "placeholderEmail": "sample@example.com",
+    "placeholderContact": "L’adresse et le téléphone réels apparaîtront ici après confirmation."
+  },
+  "values": {
+    "nature": {
+      "title": "Protéger la nature",
+      "example": "Chaque appel jour-falaise exemple inclut un guide de conduite au pied de voie, un plan déchets et le soin de la végétation."
+    },
+    "travel": {
+      "title": "Voyage à faible impact",
+      "example": "Les programmes examinent l’accès à la falaise, le stationnement et le matériel, et privilégient des options moins impactantes."
+    },
+    "access": {
+      "title": "Accessibilité et inclusion",
+      "example": "Prérequis, niveau de voie exemple et listes de matériel sont écrits clairement pour des décisions éclairées."
+    },
+    "solidarity": {
+      "title": "Solidarité et respect",
+      "example": "Le respect des communautés locales de voies et des grimpeurs figure dans la checklist d’exécution exemple."
+    },
+    "fairness": {
+      "title": "Équité et responsabilité partagée",
+      "example": "Capacité, coûts et rôles exemples sont annoncés ouvertement ; l’apprentissage collectif fait partie du bilan."
+    }
+  },
+  "footer": {
+    "rights": "Unité d’escalade sportive — École d’escalade de Téhéran",
+    "photoCredit": "Photo héro : secteur Polekhab (archives du site ; remplaçable)",
+    "suite": "Suite de l’école"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "heading": "404",
+    "lead": "Ce chemin n’existe pas ou a été déplacé.",
+    "home": "Retour à l’accueil"
+  }
+}

@@ -1,0 +1,80 @@
+---
+import { getMessages, localePath, type Locale } from "../lib/i18n";
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = getMessages(locale);
+const year = new Date().getFullYear();
+---
+<footer class="footer">
+  <div class="tcs-container grid">
+    <div>
+      <p class="brand">{t.meta.siteName}</p>
+      <p class="muted">{t.meta.siteTagline}</p>
+    </div>
+    <div>
+      <p class="label">{t.footer.suite}</p>
+      <ul>
+        <li>
+          <a href={t.meta.motherUrl} rel="noopener noreferrer">{t.meta.motherName}</a>
+        </li>
+        <li>
+          <a href="https://logbook.rocks" rel="noopener noreferrer">logbook.rocks</a>
+        </li>
+        <li>
+          <a href="https://skibergsteigen.ir" rel="noopener noreferrer">skibergsteigen.ir</a>
+        </li>
+      </ul>
+    </div>
+    <div>
+      <p class="muted">© {year} {t.footer.rights}</p>
+      <p class="muted small">
+        <a href={localePath(locale, "contact")}>{t.nav.contact}</a>
+        ·
+        <a href={t.meta.motherUrl} rel="noopener noreferrer">{t.nav.mother}</a>
+      </p>
+      <p class="muted small">{t.footer.photoCredit}</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    margin-top: var(--tcs-space-8);
+    padding-block: var(--tcs-space-7);
+    border-top: 1px solid var(--tcs-border);
+    background: color-mix(in srgb, var(--tcs-ink) 92%, #120e0b);
+    color: #efe4d8;
+  }
+  .footer a {
+    color: #efe4d8;
+  }
+  .grid {
+    display: grid;
+    gap: var(--tcs-space-5);
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  }
+  .brand {
+    font-weight: 750;
+    margin: 0 0 0.35rem;
+  }
+  .muted {
+    color: #c4b5a6;
+    margin: 0.25rem 0;
+  }
+  .small {
+    font-size: 0.85rem;
+  }
+  .label {
+    margin: 0 0 0.5rem;
+    font-weight: 650;
+  }
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.35rem;
+  }
+</style>

@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getMessages, localePath, type Locale } from "../lib/i18n";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
+const keys = ["rock", "wall", "sport"] as const;
+---
+<BaseLayout locale={locale} route="disciplines" title={t.disciplines.title} description={t.disciplines.description}>
+  <section class="page-hero">
+    <div class="tcs-container">
+      <h1>{t.disciplines.heading}</h1>
+      <p class="tcs-lead">{t.disciplines.lead}</p>
+      <div class="tcs-grid-3">
+        {
+          keys.map((key) => (
+            <article class="tcs-card discipline-card">
+              <h2>{t.disciplines[key].title}</h2>
+              <p class="tcs-lead">{t.disciplines[key].body}</p>
+            </article>
+          ))
+        }
+      </div>
+      <div class="hero-actions" style="margin-top: 1.5rem">
+        <a class="tcs-btn tcs-btn-primary" href={localePath(locale, "courses")}>{t.nav.courses}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "programs")}>{t.nav.programs}</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

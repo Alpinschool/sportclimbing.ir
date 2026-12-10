@@ -1,13 +1,13 @@
 {
   "meta": {
-    "siteName": "Unité d’escalade sportive",
-    "siteTagline": "Rocher, murs et voies sportives",
-    "motherName": "École d’escalade de Téhéran",
+    "siteName": "Section d’escalade sportive",
+    "siteTagline": "Escalade sur rocher, escalade en salle et escalade sportive",
+    "motherName": "École de montagne de Téhéran",
     "motherUrl": "https://climbingschool.ir"
   },
   "nav": {
     "home": "Accueil",
-    "about": "À propos de l’unité",
+    "about": "À propos de la section",
     "disciplines": "Disciplines",
     "courses": "Cours",
     "programs": "Programmes et événements",
@@ -21,7 +21,7 @@
   },
   "sample": {
     "badge": "Données exemples",
-    "notice": "Cette section utilise un contenu exemple clairement marqué et remplaçable ; il n’est pas définitif tant qu’il n’est pas confirmé."
+    "notice": "Cette page utilise un contenu exemple clairement marqué et remplaçable ; il n’est pas définitif tant qu’il n’est pas confirmé."
   },
   "states": {
     "loading": "Chargement…",
@@ -31,26 +31,26 @@
     "noResults": "Aucun résultat pour cette recherche."
   },
   "home": {
-    "title": "Unité d’escalade sportive",
-    "description": "Formation et programmes d’escalade sur rocher, murs et voies sportives au sein de l’École d’escalade de Téhéran.",
-    "heroTitle": "Unité d’escalade sportive",
-    "heroLead": "Formation responsable sur rocher et murs, programmes d’escalade sportive et pratique à faible impact en montagne.",
+    "title": "Section d’escalade sportive",
+    "description": "Formation et programmes d’escalade sur rocher, en salle et sportive au sein de l’École de montagne de Téhéran.",
+    "heroTitle": "Section d’escalade sportive",
+    "heroLead": "Formation responsable sur rocher et en salle, programmes d’escalade sportive et pratique à faible impact en montagne.",
     "ctaCourses": "Cours",
     "ctaPrograms": "Programmes et événements",
     "ctaDisciplines": "Disciplines",
     "disciplinesHeading": "Trois domaines de pratique",
-    "disciplinesLead": "Rocher naturel, murs et voies sportives — en cohérence avec l’école.",
+    "disciplinesLead": "Escalade sur rocher, escalade en salle et escalade sportive — en cohérence avec l’école.",
     "programsHeading": "Formation et programmes de course",
-    "programsLead": "Au-delà des cours, cette unité conçoit des programmes et événements liés à l’escalade sportive.",
+    "programsLead": "Au-delà des cours, cette section conçoit des programmes et événements liés à l’escalade sportive.",
     "valuesHeading": "Valeurs que nous pratiquons",
     "valuesLead": "Nous illustrons les valeurs par des exemples concrets dans les programmes, pas seulement par des slogans.",
     "motherCta": "Retour au site mère"
   },
   "about": {
-    "title": "À propos de l’unité d’escalade sportive",
-    "description": "Place de l’unité d’escalade sportive dans l’École d’escalade de Téhéran.",
-    "heading": "À propos de cette unité",
-    "lead": "Cette unité fait partie de l’École d’escalade de Téhéran : elle forme, conçoit des programmes sportifs et soutient l’apprentissage collectif sur rocher et murs.",
+    "title": "À propos de la section d’escalade sportive",
+    "description": "Place de la section d’escalade sportive dans l’École de montagne de Téhéran.",
+    "heading": "À propos de cette section",
+    "lead": "Cette section fait partie de l’École de montagne de Téhéran : elle forme, conçoit des programmes d’escalade sportive et soutient l’apprentissage collectif sur rocher et en salle.",
     "body1": "L’identité visuelle et les parcours du site restent cohérents avec le site mère, avec un accent plus chaud et énergique adapté à l’escalade sportive.",
     "body2": "Tant que les détails réels ne sont pas confirmés, les faits opérationnels restent marqués comme exemples. Aucune affiliation organisationnelle externe n’est revendiquée.",
     "instructorsHeading": "Encadrants exemples",
@@ -58,19 +58,19 @@
   },
   "disciplines": {
     "title": "Disciplines et domaines",
-    "description": "Escalade sur rocher, mur/salle et voies sportives.",
+    "description": "Escalade sur rocher, escalade en salle et escalade sportive.",
     "heading": "Disciplines et domaines",
-    "lead": "Trois domaines centraux de cette unité ; les détails des cours et programmes sont sur leurs pages.",
+    "lead": "Trois domaines centraux de cette section ; les détails des cours et programmes sont sur leurs pages.",
     "rock": {
       "title": "Escalade sur rocher",
       "body": "Pratique et formation sur rocher naturel, avec sécurité, respect de l’environnement de falaise et apprentissage progressif."
     },
     "wall": {
-      "title": "Mur et salle",
-      "body": "Travail sur mur indoor ou outdoor pour les bases, la condition et une pratique plus sûre avant le rocher."
+      "title": "Escalade en salle",
+      "body": "Travail en SAE / salle pour les bases, la condition et une pratique plus sûre avant le rocher."
     },
     "sport": {
-      "title": "Voies sportives",
+      "title": "Escalade sportive",
       "body": "Focus sur les voies sportives équipées, la technique de tête et la gestion du risque sur des lignes d’entraînement exemples."
     }
   },
@@ -91,20 +91,20 @@
   },
   "reports": {
     "title": "Comptes rendus",
-    "description": "Comptes rendus exemples d’ascensions et d’activités de l’unité.",
+    "description": "Comptes rendus exemples d’ascensions et d’activités de la section.",
     "heading": "Comptes rendus",
     "lead": "Les comptes rendus sont publiés après les programmes. Les éléments ci-dessous illustrent seulement la structure."
   },
   "news": {
     "title": "Actualités",
-    "description": "Actualités et mises à jour exemples de l’unité.",
+    "description": "Actualités et mises à jour exemples de la section.",
     "heading": "Actualités",
     "lead": "Tant que de vraies actualités ne sont pas publiées, seuls la mise en page et des éléments exemples apparaissent."
   },
   "contact": {
     "title": "Contact",
     "description": "Chemin de contact exemple jusqu’à confirmation des détails.",
-    "heading": "Contacter l’unité",
+    "heading": "Contacter la section",
     "lead": "Le formulaire ne valide que côté navigateur et n’est relié à aucun service réel.",
     "name": "Nom",
     "email": "E-mail",
@@ -139,7 +139,7 @@
     }
   },
   "footer": {
-    "rights": "Unité d’escalade sportive — École d’escalade de Téhéran",
+    "rights": "Section d’escalade sportive — École de montagne de Téhéran",
     "photoCredit": "Photo héro : secteur Polekhab (archives du site ; remplaçable)",
     "suite": "Suite de l’école"
   },

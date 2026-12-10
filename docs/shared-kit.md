@@ -6,15 +6,15 @@ Copied from the mother site (`climbingschool.ir` / `packages/tcs-shared`) per `d
 
 ```
 packages/tcs-shared/
-  locales.ts          # unit route keys (includes disciplines; no library)
-  i18n/*.json         # unit UI catalogs
+  locales.ts          # section route keys (includes disciplines; no library)
+  i18n/*.json         # section UI catalogs
   styles/tokens.css   # --tcs-* with warmer sport accents
   styles/base.css
 ```
 
 ## Sport accent overrides
 
-| Token | Mother | Sport unit |
+| Token | Mother | Sport section |
 | --- | --- | --- |
 | `--tcs-fir` | lichen green | warm coral `#c45c2c` |
 | `--tcs-ice` | glacier blue | sandstone amber `#e08a4e` |

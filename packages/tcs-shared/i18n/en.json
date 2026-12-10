@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "siteName": "Sport Climbing Unit",
+    "siteTagline": "Rock, walls, and sport routes",
+    "motherName": "Tehran Climbing School",
+    "motherUrl": "https://climbingschool.ir"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About the unit",
+    "disciplines": "Disciplines",
+    "courses": "Courses",
+    "programs": "Programs & events",
+    "reports": "Reports",
+    "news": "News",
+    "contact": "Contact",
+    "mother": "Mother site",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "language": "Language"
+  },
+  "sample": {
+    "badge": "Sample data",
+    "notice": "This section uses clearly marked, replaceable sample content and is not final until confirmed."
+  },
+  "states": {
+    "loading": "Loading…",
+    "empty": "Nothing to show yet.",
+    "error": "Something went wrong while loading.",
+    "retry": "Try again",
+    "noResults": "No results match this search."
+  },
+  "home": {
+    "title": "Sport Climbing Unit",
+    "description": "Training and programs for rock climbing, walls, and sport routes within Tehran Climbing School.",
+    "heroTitle": "Sport Climbing Unit",
+    "heroLead": "Responsible training on rock and walls, sport climb programs, and low-impact practice in the mountain environment.",
+    "ctaCourses": "Courses",
+    "ctaPrograms": "Programs & events",
+    "ctaDisciplines": "Disciplines",
+    "disciplinesHeading": "Three fields of practice",
+    "disciplinesLead": "Natural rock, indoor/outdoor walls, and sport routes — sharing the school’s design and values.",
+    "programsHeading": "Training and climb programs",
+    "programsLead": "Beyond courses, this unit designs sport-climbing programs and related events.",
+    "valuesHeading": "Values we practice",
+    "valuesLead": "We show values through practical examples in programs—not slogans alone.",
+    "motherCta": "Back to the mother site"
+  },
+  "about": {
+    "title": "About the Sport Climbing Unit",
+    "description": "How the sport climbing unit sits within Tehran Climbing School.",
+    "heading": "About this unit",
+    "lead": "This unit is part of Tehran Climbing School: it teaches, designs sport climb programs, and supports shared learning on rock and walls.",
+    "body1": "Visual identity and site paths stay coherent with the mother site, with a warmer, more energetic accent suited to sport climbing.",
+    "body2": "Until real details are confirmed, operational facts stay marked as sample content. No outside organizational affiliation is claimed.",
+    "instructorsHeading": "Sample instructors",
+    "instructorsLead": "Profiles are sample and replaceable."
+  },
+  "disciplines": {
+    "title": "Disciplines and fields",
+    "description": "Rock climbing, wall/gym climbing, and sport routes.",
+    "heading": "Disciplines and fields",
+    "lead": "Three core fields for this unit; course and program details live on their own pages.",
+    "rock": {
+      "title": "Rock climbing",
+      "body": "Practice and training on natural rock with emphasis on safety, respect for the crag environment, and gradual learning."
+    },
+    "wall": {
+      "title": "Wall and gym climbing",
+      "body": "Indoor or outdoor wall work for fundamentals, conditioning, and safer practice before outdoor rock."
+    },
+    "sport": {
+      "title": "Sport climbs",
+      "body": "Focus on bolted sport routes, lead technique, and risk management on sample training lines."
+    }
+  },
+  "courses": {
+    "title": "Courses and educational programs",
+    "description": "Sample sport climbing courses (replaceable).",
+    "heading": "Courses and educational programs",
+    "lead": "The list below is sample content; level, dates, prices, and capacity are not final."
+  },
+  "programs": {
+    "title": "Climb programs and events",
+    "description": "Sample sport climbing programs and events.",
+    "heading": "Programs and events",
+    "lead": "Climb programs and related events; operational details remain sample until confirmed.",
+    "howToJoin": "How to join a program",
+    "howToJoinBody": "When a real call is published, requirements, technical level, and capacity will appear here. For now only a sample contact path is shown.",
+    "events": "Sample events"
+  },
+  "reports": {
+    "title": "Reports",
+    "description": "Sample climb and activity reports for the unit.",
+    "heading": "Reports",
+    "lead": "Reports publish after programs finish. Items below illustrate structure only."
+  },
+  "news": {
+    "title": "News",
+    "description": "Sample news and updates for the unit.",
+    "heading": "News",
+    "lead": "Until real news is published, only layout and sample items appear."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Sample contact path until confirmed details are provided.",
+    "heading": "Contact the unit",
+    "lead": "The form validates in the browser only and is not connected to a live service.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Submit sample",
+    "success": "Accepted locally (real delivery is not enabled yet).",
+    "emailError": "Enter a valid email.",
+    "required": "This field is required.",
+    "placeholderEmail": "sample@example.com",
+    "placeholderContact": "Real address and phone will appear here after confirmation."
+  },
+  "values": {
+    "nature": {
+      "title": "Protecting nature",
+      "example": "Each sample rock-day call includes a crag conduct guide, waste plan, and care for vegetation at the base."
+    },
+    "travel": {
+      "title": "Low-impact travel",
+      "example": "Programs review travel to the crag, parking, and gear impact and favor lower-impact options."
+    },
+    "access": {
+      "title": "Accessibility and inclusion",
+      "example": "Prerequisites, sample route level, and gear lists are written clearly so diverse participants can decide."
+    },
+    "solidarity": {
+      "title": "Solidarity and respect",
+      "example": "Respect for local route communities and fellow climbers is part of the sample run checklist."
+    },
+    "fairness": {
+      "title": "Fairness and shared responsibility",
+      "example": "Sample capacity, costs, and roles are stated openly; shared learning is part of review."
+    }
+  },
+  "footer": {
+    "rights": "Sport Climbing Unit — Tehran Climbing School",
+    "photoCredit": "Hero photo: Polekhab climbing area (site archive; replaceable)",
+    "suite": "School suite"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "heading": "404",
+    "lead": "This path does not exist or has moved.",
+    "home": "Back home"
+  }
+}

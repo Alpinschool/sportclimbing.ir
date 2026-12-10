@@ -1,0 +1,49 @@
+:root {
+  /* Shared TCS base — sport unit overrides accents below for warmer energy */
+  --tcs-ink: #1a1c24;
+  --tcs-ink-soft: #2a2f3a;
+  --tcs-snow: #f7f4f0;
+  --tcs-mist: #efe8e1;
+  --tcs-cloud: #e2d8cf;
+  /* Warmer energetic accents (coherent with mother --tcs-* names) */
+  --tcs-fir: #c45c2c;
+  --tcs-fir-deep: #9a3f1c;
+  --tcs-ice: #e08a4e;
+  --tcs-rope: #c9a227;
+  --tcs-danger: #9b3b3b;
+  --tcs-ok: #3d6b4f;
+  --tcs-focus: #b85a28;
+
+  --tcs-surface: var(--tcs-snow);
+  --tcs-surface-elevated: #ffffff;
+  --tcs-text: var(--tcs-ink);
+  --tcs-text-muted: #5a534c;
+  --tcs-border: color-mix(in srgb, var(--tcs-ink) 12%, transparent);
+  --tcs-accent: var(--tcs-fir);
+  --tcs-accent-contrast: #fff8f3;
+
+  --tcs-font-fa: "Estedad", "Tahoma", sans-serif;
+  --tcs-font-ar: "Estedad", "Tahoma", sans-serif;
+  --tcs-font-latin-display: "Syne", "Segoe UI", sans-serif;
+  --tcs-font-latin: "Figtree", "Segoe UI", sans-serif;
+
+  --tcs-space-1: 0.25rem;
+  --tcs-space-2: 0.5rem;
+  --tcs-space-3: 0.75rem;
+  --tcs-space-4: 1rem;
+  --tcs-space-5: 1.5rem;
+  --tcs-space-6: 2rem;
+  --tcs-space-7: 3rem;
+  --tcs-space-8: 4.5rem;
+
+  --tcs-radius-sm: 0.35rem;
+  --tcs-radius-md: 0.65rem;
+  --tcs-radius-lg: 1rem;
+
+  --tcs-shadow-soft: 0 12px 40px color-mix(in srgb, var(--tcs-ink) 10%, transparent);
+  --tcs-max: 70rem;
+  --tcs-header-h: 4rem;
+
+  --tcs-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --tcs-dur: 280ms;
+}

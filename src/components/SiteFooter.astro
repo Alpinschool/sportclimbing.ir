@@ -5,7 +5,7 @@ interface Props {
 }
 const { locale } = Astro.props;
 const t = getMessages(locale);
-const year = new Date().getFullYear();
+const year = 2026;
 ---
 <footer class="footer">
   <div class="tcs-container grid">
@@ -34,7 +34,12 @@ const year = new Date().getFullYear();
       </ul>
     </div>
     <div>
-      <p class="muted">© {year} {t.footer.rights}</p>
+      <p class="muted copyright">
+        © {year}{" "}
+        <a href={peerPath("mother", locale, "home")}>{t.meta.motherName}</a>
+        {" "}{t.footer.copyrightAnd}{" "}
+        <a href={t.footer.kavehrsUrl} rel="noopener noreferrer">{t.footer.kavehrsName}</a>
+      </p>
       <p class="muted small">
         <a href={localePath(locale, "contact")}>{t.nav.contact}</a>
         ·

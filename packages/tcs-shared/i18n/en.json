@@ -141,7 +141,10 @@
   "footer": {
     "rights": "Sport climbing section — Tehran Climbing School",
     "photoCredit": "Hero photo: Polekhab climbing area (site archive; replaceable)",
-    "suite": "School suite"
+    "suite": "School suite",
+    "copyrightAnd": "and",
+    "kavehrsName": "Kavehrs.com",
+    "kavehrsUrl": "https://www.kavehrs.com"
   },
   "notFound": {
     "title": "Page not found",

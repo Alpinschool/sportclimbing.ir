@@ -141,7 +141,10 @@
   "footer": {
     "rights": "Fachbereich Sportklettern — Teheraner Bergsteigerschule",
     "photoCredit": "Hero-Foto: Klettergebiet Polekhab (Seitenarchiv; austauschbar)",
-    "suite": "Schul-Suite"
+    "suite": "Schul-Suite",
+    "copyrightAnd": "und",
+    "kavehrsName": "Kavehrs.com",
+    "kavehrsUrl": "https://www.kavehrs.com"
   },
   "notFound": {
     "title": "Seite nicht gefunden",

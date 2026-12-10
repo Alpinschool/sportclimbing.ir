@@ -141,7 +141,10 @@
   "footer": {
     "rights": "بخش صعودهای ورزشی — مدرسه کوهنوردی تهران",
     "photoCredit": "تصویر قهرمان صفحه: منطقهٔ سنگ‌نوردی پول‌خواب (بایگانی سایت؛ جایگزین‌پذیر)",
-    "suite": "مجموعه مدرسه"
+    "suite": "مجموعه مدرسه",
+    "copyrightAnd": "و",
+    "kavehrsName": "Kavehrs.com",
+    "kavehrsUrl": "https://www.kavehrs.com"
   },
   "notFound": {
     "title": "صفحه پیدا نشد",

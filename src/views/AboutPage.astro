@@ -2,7 +2,7 @@
 import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { sampleInstructors } from "../data/sample";
-import { getMessages, type Locale } from "../lib/i18n";
+import { getMessages, peerPath, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
@@ -14,6 +14,11 @@ const t = getMessages(locale);
       <p class="tcs-lead">{t.about.lead}</p>
       <p>{t.about.body1}</p>
       <p>{t.about.body2}</p>
+      <p class="tcs-lead">{t.cross.aboutSchoolSummary}</p>
+      <div class="hero-actions">
+        <a class="tcs-btn tcs-btn-primary" href={peerPath("mother", locale, "about")}>{t.cross.motherAboutLink}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={peerPath("mother", locale, "instructors")}>{t.cross.motherInstructorsLink}</a>
+      </div>
       <h2 style="margin-top: 2rem">{t.about.instructorsHeading}</h2>
       <p class="tcs-lead">{t.about.instructorsLead}</p>
       <p class="tcs-notice">{t.sample.notice}</p>

@@ -32,7 +32,7 @@
   },
   "home": {
     "title": "Section d’escalade sportive",
-    "description": "Formation et programmes d’escalade sur rocher, en salle et sportive au sein de l’École de montagne de Téhéran.",
+    "description": "Section d’escalade sportive de l’École de montagne de Téhéran : rocher, salle et escalade sportive.",
     "heroTitle": "Section d’escalade sportive",
     "heroLead": "Formation responsable sur rocher et en salle, programmes d’escalade sportive et pratique à faible impact en montagne.",
     "ctaCourses": "Cours",
@@ -43,22 +43,22 @@
     "programsHeading": "Formation et programmes de course",
     "programsLead": "Au-delà des cours, cette section conçoit des programmes et événements liés à l’escalade sportive.",
     "valuesHeading": "Valeurs que nous pratiquons",
-    "valuesLead": "Nous illustrons les valeurs par des exemples concrets dans les programmes, pas seulement par des slogans.",
+    "valuesLead": "Les valeurs de l’école — soin de la nature, voyage à faible impact, inclusion, solidarité et responsabilité partagée — sont sur le site mère ; cette section les applique sur rocher et en salle.",
     "motherCta": "Retour au site mère"
   },
   "about": {
     "title": "À propos de la section d’escalade sportive",
-    "description": "Place de la section d’escalade sportive dans l’École de montagne de Téhéran.",
+    "description": "À propos de la section d’escalade sportive ; le contexte école est sur le site mère.",
     "heading": "À propos de cette section",
-    "lead": "Cette section fait partie de l’École de montagne de Téhéran : elle forme, conçoit des programmes d’escalade sportive et soutient l’apprentissage collectif sur rocher et en salle.",
-    "body1": "L’identité visuelle et les parcours du site restent cohérents avec le site mère, avec un accent plus chaud et énergique adapté à l’escalade sportive.",
-    "body2": "Tant que les détails réels ne sont pas confirmés, les faits opérationnels restent marqués comme exemples. Aucune affiliation organisationnelle externe n’est revendiquée.",
+    "lead": "Cette section forme et organise sur rocher et en salle. L’identité globale de l’école est sur le site mère.",
+    "body1": "Le contenu ici est propre à l’escalade sportive ; valeurs, bibliothèque et accès communs restent sur le site mère.",
+    "body2": "Tant que les détails ne sont pas confirmés, les faits restent exemples. Aucune affiliation externe n’est revendiquée.",
     "instructorsHeading": "Encadrants exemples",
     "instructorsLead": "Les profils sont des exemples remplaçables."
   },
   "disciplines": {
     "title": "Disciplines et domaines",
-    "description": "Escalade sur rocher, escalade en salle et escalade sportive.",
+    "description": "Domaines de la section d’escalade sportive : rocher, salle et escalade sportive.",
     "heading": "Disciplines et domaines",
     "lead": "Trois domaines centraux de cette section ; les détails des cours et programmes sont sur leurs pages.",
     "rock": {
@@ -76,34 +76,34 @@
   },
   "courses": {
     "title": "Cours et programmes éducatifs",
-    "description": "Cours d’escalade sportive exemples (remplaçables).",
+    "description": "Cours exemples propres à la section d’escalade sportive (remplaçables).",
     "heading": "Cours et programmes éducatifs",
     "lead": "La liste ci-dessous est un exemple ; niveau, dates, prix et capacité ne sont pas définitifs."
   },
   "programs": {
     "title": "Programmes de course et événements",
-    "description": "Programmes et événements d’escalade sportive exemples.",
+    "description": "Programmes et événements exemples de la section d’escalade sportive.",
     "heading": "Programmes et événements",
     "lead": "Programmes de course et événements liés ; les détails opérationnels restent exemples jusqu’à confirmation.",
     "howToJoin": "Comment rejoindre un programme",
-    "howToJoinBody": "Lorsqu’un appel réel sera publié, les prérequis, le niveau technique et la capacité apparaîtront ici. Pour l’instant seul un chemin de contact exemple est montré.",
+    "howToJoinBody": "L’inscription aux programmes de l’école est publiée sur le site mère. Les appels propres à cette section apparaîtront ici une fois confirmés.",
     "events": "Événements exemples"
   },
   "reports": {
     "title": "Comptes rendus",
-    "description": "Comptes rendus exemples d’ascensions et d’activités de la section.",
+    "description": "Comptes rendus exemples de la section d’escalade sportive.",
     "heading": "Comptes rendus",
     "lead": "Les comptes rendus sont publiés après les programmes. Les éléments ci-dessous illustrent seulement la structure."
   },
   "news": {
     "title": "Actualités",
-    "description": "Actualités et mises à jour exemples de la section.",
+    "description": "Actualités exemples de la section d’escalade sportive.",
     "heading": "Actualités",
     "lead": "Tant que de vraies actualités ne sont pas publiées, seuls la mise en page et des éléments exemples apparaissent."
   },
   "contact": {
     "title": "Contact",
-    "description": "Chemin de contact exemple jusqu’à confirmation des détails.",
+    "description": "Contact exemple de la section ; le contact école est sur le site mère.",
     "heading": "Contacter la section",
     "lead": "Le formulaire ne valide que côté navigateur et n’est relié à aucun service réel.",
     "name": "Nom",
@@ -119,23 +119,23 @@
   "values": {
     "nature": {
       "title": "Protéger la nature",
-      "example": "Chaque appel jour-falaise exemple inclut un guide de conduite au pied de voie, un plan déchets et le soin de la végétation."
+      "example": "Les valeurs de l’école — soin de la nature, voyage à faible impact, inclusion, solidarité et responsabilité partagée — sont sur le site mère ; cette section les applique sur rocher et en salle."
     },
     "travel": {
       "title": "Voyage à faible impact",
-      "example": "Les programmes examinent l’accès à la falaise, le stationnement et le matériel, et privilégient des options moins impactantes."
+      "example": "Les valeurs de l’école — soin de la nature, voyage à faible impact, inclusion, solidarité et responsabilité partagée — sont sur le site mère ; cette section les applique sur rocher et en salle."
     },
     "access": {
       "title": "Accessibilité et inclusion",
-      "example": "Prérequis, niveau de voie exemple et listes de matériel sont écrits clairement pour des décisions éclairées."
+      "example": "Les valeurs de l’école — soin de la nature, voyage à faible impact, inclusion, solidarité et responsabilité partagée — sont sur le site mère ; cette section les applique sur rocher et en salle."
     },
     "solidarity": {
       "title": "Solidarité et respect",
-      "example": "Le respect des communautés locales de voies et des grimpeurs figure dans la checklist d’exécution exemple."
+      "example": "Les valeurs de l’école — soin de la nature, voyage à faible impact, inclusion, solidarité et responsabilité partagée — sont sur le site mère ; cette section les applique sur rocher et en salle."
     },
     "fairness": {
       "title": "Équité et responsabilité partagée",
-      "example": "Capacité, coûts et rôles exemples sont annoncés ouvertement ; l’apprentissage collectif fait partie du bilan."
+      "example": "Les valeurs de l’école — soin de la nature, voyage à faible impact, inclusion, solidarité et responsabilité partagée — sont sur le site mère ; cette section les applique sur rocher et en salle."
     }
   },
   "footer": {
@@ -148,5 +148,26 @@
     "heading": "404",
     "lead": "Ce chemin n’existe pas ou a été déplacé.",
     "home": "Retour à l’accueil"
+  },
+  "cross": {
+    "valuesSummary": "Les valeurs de l’école — soin de la nature, voyage à faible impact, inclusion, solidarité et responsabilité partagée — sont sur le site mère ; cette section les applique sur rocher et en salle.",
+    "valuesLink": "Valeurs et à propos de l’école",
+    "motherProgramsLink": "Programmes de course de l’école et inscription",
+    "motherCoursesLink": "Aperçu des cours de l’école",
+    "motherLibraryLink": "Bibliothèque de fascicules",
+    "motherContactLink": "Contact de l’école",
+    "motherInstructorsLink": "Encadrants de l’école",
+    "motherAboutLink": "À propos de l’École de montagne de Téhéran",
+    "howToJoinSummary": "Les conditions de participation sont publiées avec les appels de programmes sur le site mère.",
+    "contactSummary": "Pour le contact général de l’école, utilisez le site mère ; ce formulaire concerne seulement la section d’escalade sportive et n’est pas relié à un service réel.",
+    "aboutSchoolSummary": "La place de l’école, ses valeurs et l’accès aux programmes sont sur le site mère.",
+    "alpineBridge": "Pour l’alpinisme, la cascade de glace et les grandes voies, voir la section alpine.",
+    "alpineDisciplinesLink": "Disciplines de la section alpine",
+    "alpineHomeLink": "Section alpine",
+    "skiBridge": "Pour le ski-alpinisme et le ski de randonnée, voir la section ski-alpinisme.",
+    "skiHomeLink": "Section ski-alpinisme",
+    "skiDisciplinesLink": "Disciplines de la section ski-alpinisme",
+    "openMother": "Lire sur le site mère",
+    "relatedOnMother": "Sur le site mère"
   }
 }

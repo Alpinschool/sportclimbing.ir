@@ -3,9 +3,11 @@ import LanguageSwitcher from "./LanguageSwitcher.astro";
 import {
   getMessages,
   localePath,
+  peerPath,
   type Locale,
   type RouteKey,
 } from "../lib/i18n";
+
 
 interface Props {
   locale: Locale;
@@ -54,7 +56,10 @@ const links: { key: RouteKey; label: string }[] = [
           ))
         }
         <li>
-          <a href={t.meta.motherUrl} rel="noopener noreferrer">{t.nav.mother}</a>
+          <a href={peerPath("mother", locale, "home")}>{t.nav.mother}</a>
+        </li>
+        <li>
+          <a href={peerPath("mother", locale, "library")}>{t.cross.motherLibraryLink}</a>
         </li>
       </ul>
       <LanguageSwitcher locale={locale} route={route} label={t.nav.language} />

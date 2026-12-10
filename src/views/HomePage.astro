@@ -1,14 +1,12 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { getMessages, localePath, type Locale } from "../lib/i18n";
+import { getMessages, localePath, peerPath, type Locale } from "../lib/i18n";
 
 interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
 const t = getMessages(locale);
-const valueKeys = ["nature", "travel", "access", "solidarity", "fairness"] as const;
 const disciplineKeys = ["rock", "wall", "sport"] as const;
 const heroAlt =
   locale === "fa"
@@ -56,9 +54,11 @@ const heroAlt =
           ))
         }
       </div>
-      <p style="margin-top: 1.25rem">
+      <p class="tcs-lead" style="margin-top: 1.25rem">{t.cross.alpineBridge}</p>
+      <div class="hero-actions">
         <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "disciplines")}>{t.nav.disciplines}</a>
-      </p>
+        <a class="tcs-btn tcs-btn-ghost" href={peerPath("alpine", locale, "disciplines")}>{t.cross.alpineDisciplinesLink}</a>
+      </div>
     </div>
   </section>
 
@@ -69,6 +69,7 @@ const heroAlt =
       <div class="hero-actions">
         <a class="tcs-btn tcs-btn-primary" href={localePath(locale, "courses")}>{t.nav.courses}</a>
         <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "programs")}>{t.nav.programs}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={peerPath("mother", locale, "programs")}>{t.cross.motherProgramsLink}</a>
         <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "reports")}>{t.nav.reports}</a>
       </div>
     </div>
@@ -77,20 +78,8 @@ const heroAlt =
   <section class="tcs-section" aria-labelledby="values-heading">
     <div class="tcs-container">
       <h2 id="values-heading">{t.home.valuesHeading}</h2>
-      <p class="tcs-lead">{t.home.valuesLead}</p>
-      <div class="value-list">
-        {
-          valueKeys.map((key) => (
-            <article>
-              <div class="item-meta">
-                <h3>{t.values[key].title}</h3>
-                <SampleBadge t={t} />
-              </div>
-              <p>{t.values[key].example}</p>
-            </article>
-          ))
-        }
-      </div>
+      <p class="tcs-lead">{t.cross.valuesSummary}</p>
+      <a class="tcs-btn tcs-btn-primary" href={peerPath("mother", locale, "about")}>{t.cross.valuesLink}</a>
     </div>
   </section>
 
@@ -101,9 +90,10 @@ const heroAlt =
           <p class="tcs-eyebrow">{t.footer.suite}</p>
           <p class="tcs-lead" style="margin: 0">{t.meta.motherName}</p>
         </div>
-        <a class="tcs-btn tcs-btn-primary" href={t.meta.motherUrl} rel="noopener noreferrer">
-          {t.home.motherCta}
-        </a>
+        <div class="hero-actions">
+          <a class="tcs-btn tcs-btn-primary" href={peerPath("mother", locale, "home")}>{t.home.motherCta}</a>
+          <a class="tcs-btn tcs-btn-ghost" href={peerPath("mother", locale, "library")}>{t.cross.motherLibraryLink}</a>
+        </div>
       </div>
     </div>
   </section>

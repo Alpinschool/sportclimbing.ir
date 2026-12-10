@@ -141,7 +141,10 @@
   "footer": {
     "rights": "Section d’escalade sportive — École de montagne de Téhéran",
     "photoCredit": "Photo héro : secteur Polekhab (archives du site ; remplaçable)",
-    "suite": "Suite de l’école"
+    "suite": "Suite de l’école",
+    "copyrightAnd": "et",
+    "kavehrsName": "Kavehrs.com",
+    "kavehrsUrl": "https://www.kavehrs.com"
   },
   "notFound": {
     "title": "Page introuvable",

@@ -1,11 +1,17 @@
 ---
 import type { Messages } from "../lib/i18n";
+import { FORMSUBMIT_AJAX_URL } from "../lib/contact";
+
 interface Props {
   t: Messages;
 }
 const { t } = Astro.props;
 ---
 <form class="contact-form" data-contact-form novalidate>
+  <label class="hp" aria-hidden="true">
+    <span>Company</span>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" />
+  </label>
   <label>
     {t.contact.name}
     <input name="name" required autocomplete="name" />
@@ -13,7 +19,7 @@ const { t } = Astro.props;
   </label>
   <label>
     {t.contact.email}
-    <input name="email" type="email" required autocomplete="email" placeholder={t.contact.emailHint || undefined} />
+    <input name="email" type="email" required autocomplete="email" />
     <p class="form-error" data-error-for="email" hidden>{t.contact.emailError}</p>
   </label>
   <label>
@@ -21,36 +27,127 @@ const { t } = Astro.props;
     <textarea name="message" rows="5" required></textarea>
     <p class="form-error" data-error-for="message" hidden>{t.contact.required}</p>
   </label>
-  <button class="tcs-btn tcs-btn-primary" type="submit">{t.contact.submit}</button>
+  <div class="actions">
+    <button class="tcs-btn tcs-btn-primary" type="submit" data-submit>
+      {t.contact.submit}
+    </button>
+    <button class="tcs-btn tcs-btn-ghost" type="button" data-retry hidden>
+      {t.contact.retry}
+    </button>
+  </div>
+  <p class="form-status" data-loading hidden>{t.contact.loading}</p>
   <p class="form-success" data-success hidden>{t.contact.success}</p>
+  <p class="form-error form-status" data-form-error hidden>{t.contact.error}</p>
 </form>
 
-<script>
-  const form = document.querySelector("[data-contact-form]");
-  form?.addEventListener("submit", (event) => {
-    event.preventDefault();
-    if (!(form instanceof HTMLFormElement)) return;
-    const data = new FormData(form);
-    const name = String(data.get("name") || "").trim();
-    const email = String(data.get("email") || "").trim();
-    const message = String(data.get("message") || "").trim();
-    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+<style>
+  .hp {
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+  }
+  .form-status,
+  .form-success,
+  .form-error {
+    margin: 0.75rem 0 0;
+  }
+  .form-success {
+    color: #2f6b3a;
+  }
+  .form-error[data-form-error] {
+    color: #8a2f2f;
+  }
+</style>
 
-    const setError = (field, show) => {
+<script define:vars={{ endpoint: FORMSUBMIT_AJAX_URL }}>
+  const form = document.querySelector("[data-contact-form]");
+  if (form instanceof HTMLFormElement) {
+    const submitBtn = form.querySelector("[data-submit]");
+    const retryBtn = form.querySelector("[data-retry]");
+    const loadingEl = form.querySelector("[data-loading]");
+    const successEl = form.querySelector("[data-success]");
+    const formErrorEl = form.querySelector("[data-form-error]");
+
+    const setFieldError = (field, show) => {
       const el = form.querySelector(`[data-error-for="${field}"]`);
       el?.toggleAttribute("hidden", !show);
     };
 
-    setError("name", !name);
-    setError("email", !emailOk);
-    setError("message", !message);
+    const setState = ({ loading = false, success = false, error = false } = {}) => {
+      loadingEl?.toggleAttribute("hidden", !loading);
+      successEl?.toggleAttribute("hidden", !success);
+      formErrorEl?.toggleAttribute("hidden", !error);
+      retryBtn?.toggleAttribute("hidden", !error);
+      if (submitBtn instanceof HTMLButtonElement) {
+        submitBtn.disabled = loading;
+      }
+    };
 
-    const success = form.querySelector("[data-success]");
-    if (!name || !emailOk || !message) {
-      success?.setAttribute("hidden", "");
-      return;
-    }
-    success?.removeAttribute("hidden");
-    form.reset();
-  });
+    const validate = () => {
+      const data = new FormData(form);
+      const name = String(data.get("name") || "").trim();
+      const email = String(data.get("email") || "").trim();
+      const message = String(data.get("message") || "").trim();
+      const honey = String(data.get("_honey") || "").trim();
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      setFieldError("name", !name);
+      setFieldError("email", !emailOk);
+      setFieldError("message", !message);
+      return { ok: Boolean(name && emailOk && message), name, email, message, honey };
+    };
+
+    const send = async () => {
+      const result = validate();
+      if (!result.ok) {
+        setState({ error: false, success: false, loading: false });
+        return;
+      }
+      // Honeypot filled: pretend success, do not send.
+      if (result.honey) {
+        setState({ success: true });
+        form.reset();
+        return;
+      }
+      setState({ loading: true });
+      try {
+        const response = await fetch(endpoint, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            name: result.name,
+            email: result.email,
+            message: result.message,
+            _subject: "sportclimbing.ir contact",
+            _template: "table",
+            _captcha: "false",
+          }),
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        setState({ success: true });
+        form.reset();
+      } catch {
+        setState({ error: true });
+      }
+    };
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      void send();
+    });
+    retryBtn?.addEventListener("click", () => {
+      void send();
+    });
+  }
 </script>

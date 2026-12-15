@@ -5,6 +5,7 @@ import { getMessages, peerPath, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
+const hasInstructors = sampleInstructors.length > 0;
 ---
 <BaseLayout locale={locale} route="about" title={t.about.title} description={t.about.description}>
   <section class="page-hero">
@@ -18,20 +19,20 @@ const t = getMessages(locale);
         <a class="tcs-btn tcs-btn-primary" href={peerPath("mother", locale, "about")}>{t.cross.motherAboutLink}</a>
         <a class="tcs-btn tcs-btn-ghost" href={peerPath("mother", locale, "instructors")}>{t.cross.motherInstructorsLink}</a>
       </div>
-      <h2 style="margin-top: 2rem">{t.about.instructorsHeading}</h2>
-      <p class="tcs-lead">{t.about.instructorsLead}</p>
       {
-        sampleInstructors.length === 0 ? (
-          <div class="tcs-status" role="status">{t.states.empty}</div>
-        ) : (
-          <div class="tcs-grid-3">
-            {sampleInstructors.map((person) => (
-              <article class="tcs-card">
-                <h3>{person.names[locale]}</h3>
-              </article>
-            ))}
-          </div>
-        )
+        hasInstructors ? (
+          <>
+            <h2 style="margin-top: 2rem">{t.about.instructorsHeading}</h2>
+            {t.about.instructorsLead ? <p class="tcs-lead">{t.about.instructorsLead}</p> : null}
+            <div class="tcs-grid-3">
+              {sampleInstructors.map((person) => (
+                <article class="tcs-card">
+                  <h3>{person.names[locale]}</h3>
+                </article>
+              ))}
+            </div>
+          </>
+        ) : null
       }
     </div>
   </section>

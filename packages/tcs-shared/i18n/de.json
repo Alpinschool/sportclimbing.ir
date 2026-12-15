@@ -50,7 +50,7 @@
     "body1": "Inhalte hier sind einheitspezifisch; gemeinsame Werte, Bibliothek und Zugangswege bleiben auf der Mutterseite.",
     "body2": "Keine externe Organisationszugehörigkeit wird beansprucht.",
     "instructorsHeading": "Ausbilder",
-    "instructorsLead": "Profile erscheinen, sobald die Angaben bestätigt sind."
+    "instructorsLead": ""
   },
   "disciplines": {
     "title": "Bereiche und Disziplinen",
@@ -74,44 +74,45 @@
     "title": "Kurse und Ausbildungsprogramme",
     "description": "Kurse der Einheit für Felsklettern und Sportklettern.",
     "heading": "Kurse und Ausbildungsprogramme",
-    "lead": "Die Kursliste erscheint, sobald die Angaben bestätigt sind."
+    "lead": ""
   },
   "programs": {
     "title": "Tourenprogramme und Events",
     "description": "Programme und Events der Einheit für Felsklettern und Sportklettern.",
     "heading": "Programme und Events",
-    "lead": "Tourenprogramme und zugehörige Events erscheinen, sobald die Angaben bestätigt sind.",
+    "lead": "",
     "howToJoin": "So nehmen Sie an einem Programm teil",
-    "howToJoinBody": "Anmeldung zu Schulprogrammen erscheint auf der Mutterseite. Einheitsbezogene Aufrufe folgen hier nach Bestätigung.",
+    "howToJoinBody": "Anmeldung zu Schulprogrammen erscheint auf der Mutterseite.",
     "events": "Events"
   },
   "reports": {
     "title": "Berichte",
     "description": "Tourberichte der Einheit für Felsklettern und Sportklettern.",
     "heading": "Berichte",
-    "lead": "Berichte erscheinen nach abgeschlossenen Programmen."
+    "lead": ""
   },
   "news": {
     "title": "News",
     "description": "News der Einheit für Felsklettern und Sportklettern.",
     "heading": "News",
-    "lead": "News erscheinen hier, sobald sie veröffentlicht sind."
+    "lead": ""
   },
   "contact": {
     "title": "Kontakt",
     "description": "Kontakt der Einheit; Schulkontakt auf der Mutterseite.",
     "heading": "Die Einheit kontaktieren",
-    "lead": "Das Formular prüft nur im Browser und ist an keinen Live-Dienst angebunden.",
+    "lead": "",
     "name": "Name",
     "email": "E-Mail",
     "message": "Nachricht",
     "submit": "Senden",
-    "success": "Lokal akzeptiert (echte Zustellung ist noch nicht aktiv).",
+    "success": "Ihre Nachricht wurde gesendet.",
     "emailError": "Geben Sie eine gültige E-Mail ein.",
     "required": "Dieses Feld ist erforderlich.",
-    "emailHint": ""
+    "loading": "Wird gesendet…",
+    "error": "Senden fehlgeschlagen.",
+    "retry": "Erneut versuchen"
   },
-
   "values": {
     "nature": {
       "title": "Natur schützen",
@@ -157,7 +158,7 @@
     "motherInstructorsLink": "Ausbilder der Schule",
     "motherAboutLink": "Über die Teheraner Bergsteigerschule",
     "howToJoinSummary": "Teilnahmebedingungen erscheinen mit den Programmaufrufen auf der Mutterseite.",
-    "contactSummary": "Für den allgemeinen Schulkontakt die Mutterseite nutzen; dieses Formular gilt nur für die Einheit für Felsklettern und Sportklettern und ist nicht an einen Live-Dienst angebunden.",
+    "contactSummary": "Für den allgemeinen Schulkontakt die Mutterseite nutzen; dieses Formular gilt für die Einheit für Felsklettern und Sportklettern.",
     "aboutSchoolSummary": "Gesamtposition der Schule, Werte und Zugang zu Programmen stehen auf der Mutterseite.",
     "alpineBridge": "Für Bergsteigen, Eisklettern, Drytooling, große / lange Touren und Mixedklettern siehe die Alpin-Einheit.",
     "alpineDisciplinesLink": "Bereiche der Alpin-Einheit",

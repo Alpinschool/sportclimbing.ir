@@ -15,6 +15,8 @@ describe("FormSubmit contact endpoint", () => {
     expect(source).toContain("_honey");
     expect(source).toContain("data-loading");
     expect(source).toContain("data-retry");
+    expect(source).toContain("AbortController");
+    expect(source).not.toContain("left: -10000px");
   });
 });
 

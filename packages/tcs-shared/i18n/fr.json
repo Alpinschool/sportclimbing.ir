@@ -50,7 +50,7 @@
     "body1": "Le contenu ici est propre à cette unité ; valeurs, bibliothèque et accès communs restent sur le site mère.",
     "body2": "Aucune affiliation externe n’est revendiquée.",
     "instructorsHeading": "Encadrants",
-    "instructorsLead": "Les profils seront publiés lorsque les informations seront confirmées."
+    "instructorsLead": ""
   },
   "disciplines": {
     "title": "Domaines et disciplines",
@@ -74,44 +74,45 @@
     "title": "Cours et programmes éducatifs",
     "description": "Cours de l’unité d’escalade et d’escalade sportive.",
     "heading": "Cours et programmes éducatifs",
-    "lead": "La liste des cours sera publiée lorsque les informations seront confirmées."
+    "lead": ""
   },
   "programs": {
     "title": "Programmes de course et événements",
     "description": "Programmes et événements de l’unité d’escalade et d’escalade sportive.",
     "heading": "Programmes et événements",
-    "lead": "Les programmes de course et événements liés seront publiés lorsque les informations seront confirmées.",
+    "lead": "",
     "howToJoin": "Comment rejoindre un programme",
-    "howToJoinBody": "L’inscription aux programmes de l’école est publiée sur le site mère. Les appels propres à cette unité apparaîtront ici une fois confirmés.",
+    "howToJoinBody": "L’inscription aux programmes de l’école est publiée sur le site mère.",
     "events": "Événements"
   },
   "reports": {
     "title": "Comptes rendus",
     "description": "Comptes rendus de l’unité d’escalade et d’escalade sportive.",
     "heading": "Comptes rendus",
-    "lead": "Les comptes rendus sont publiés après les programmes."
+    "lead": ""
   },
   "news": {
     "title": "Actualités",
     "description": "Actualités de l’unité d’escalade et d’escalade sportive.",
     "heading": "Actualités",
-    "lead": "Les actualités apparaîtront ici lorsqu’elles seront publiées."
+    "lead": ""
   },
   "contact": {
     "title": "Contact",
     "description": "Contact de l’unité ; le contact école est sur le site mère.",
     "heading": "Contacter l’unité",
-    "lead": "Le formulaire ne valide que côté navigateur et n’est relié à aucun service réel.",
+    "lead": "",
     "name": "Nom",
     "email": "E-mail",
     "message": "Message",
     "submit": "Envoyer",
-    "success": "Accepté localement (l’envoi réel n’est pas encore activé).",
+    "success": "Votre message a été envoyé.",
     "emailError": "Saisissez un e-mail valide.",
     "required": "Ce champ est obligatoire.",
-    "emailHint": ""
+    "loading": "Envoi…",
+    "error": "Échec de l’envoi.",
+    "retry": "Réessayer"
   },
-
   "values": {
     "nature": {
       "title": "Protéger la nature",
@@ -157,7 +158,7 @@
     "motherInstructorsLink": "Encadrants de l’école",
     "motherAboutLink": "À propos de l’École de montagne de Téhéran",
     "howToJoinSummary": "Les conditions de participation sont publiées avec les appels de programmes sur le site mère.",
-    "contactSummary": "Pour le contact général de l’école, utilisez le site mère ; ce formulaire concerne seulement l’unité d’escalade et d’escalade sportive et n’est pas relié à un service réel.",
+    "contactSummary": "Pour le contact général de l’école, utilisez le site mère ; ce formulaire concerne l’unité d’escalade et d’escalade sportive.",
     "aboutSchoolSummary": "La place de l’école, ses valeurs et l’accès aux programmes sont sur le site mère.",
     "alpineBridge": "Pour l’alpinisme, la cascade de glace, le dry-tooling, les grandes voies et les escalades mixtes, voir l’unité alpine.",
     "alpineDisciplinesLink": "Domaines de l’unité alpine",

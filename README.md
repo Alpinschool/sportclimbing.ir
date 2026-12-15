@@ -26,3 +26,7 @@ See [`docs/shared-kit.md`](docs/shared-kit.md).
 ## Content note
 
 Course, program, event, report, news, and instructor lists stay empty until the owner supplies confirmed data. No outside organizational affiliations are claimed in site copy.
+
+## Contact form
+
+Posts to `me@kavehrs.com` via FormSubmit AJAX. See [`docs/contact-form.md`](docs/contact-form.md).

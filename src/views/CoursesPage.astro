@@ -5,16 +5,15 @@ import { getMessages, peerPath, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
+const hasCourses = sampleCourses.length > 0;
 ---
 <BaseLayout locale={locale} route="courses" title={t.courses.title} description={t.courses.description}>
   <section class="page-hero">
     <div class="tcs-container">
       <h1>{t.courses.heading}</h1>
-      <p class="tcs-lead">{t.courses.lead}</p>
+      {t.courses.lead ? <p class="tcs-lead">{t.courses.lead}</p> : null}
       {
-        sampleCourses.length === 0 ? (
-          <div class="tcs-status" role="status">{t.states.empty}</div>
-        ) : (
+        hasCourses ? (
           <div class="tcs-grid-3">
             {sampleCourses.map((course) => (
               <article class="tcs-card">
@@ -22,6 +21,8 @@ const t = getMessages(locale);
               </article>
             ))}
           </div>
+        ) : (
+          <p class="tcs-lead" aria-hidden="true">&nbsp;</p>
         )
       }
       <p class="tcs-lead" style="margin-top: 1.5rem">{t.cross.relatedOnMother}</p>

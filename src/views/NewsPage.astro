@@ -5,16 +5,15 @@ import { getMessages, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
+const hasNews = sampleNews.length > 0;
 ---
 <BaseLayout locale={locale} route="news" title={t.news.title} description={t.news.description}>
   <section class="page-hero">
     <div class="tcs-container">
       <h1>{t.news.heading}</h1>
-      <p class="tcs-lead">{t.news.lead}</p>
+      {t.news.lead ? <p class="tcs-lead">{t.news.lead}</p> : null}
       {
-        sampleNews.length === 0 ? (
-          <div class="tcs-status" role="status">{t.states.empty}</div>
-        ) : (
+        hasNews ? (
           <div class="tcs-grid-3">
             {sampleNews.map((item) => (
               <article class="tcs-card">
@@ -22,6 +21,8 @@ const t = getMessages(locale);
               </article>
             ))}
           </div>
+        ) : (
+          <p class="tcs-lead" aria-hidden="true">&nbsp;</p>
         )
       }
     </div>

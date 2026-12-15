@@ -41,13 +41,21 @@ const { t } = Astro.props;
 </form>
 
 <style>
+  .contact-form {
+    position: relative;
+  }
   .hp {
     position: absolute;
-    left: -10000px;
-    top: auto;
+    inset-inline-start: 0;
     width: 1px;
     height: 1px;
+    margin: 0;
+    padding: 0;
     overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    border: 0;
+    white-space: nowrap;
   }
   .actions {
     display: flex;
@@ -76,6 +84,7 @@ const { t } = Astro.props;
     const loadingEl = form.querySelector("[data-loading]");
     const successEl = form.querySelector("[data-success]");
     const formErrorEl = form.querySelector("[data-form-error]");
+    const FETCH_TIMEOUT_MS = 20000;
 
     const setFieldError = (field, show) => {
       const el = form.querySelector(`[data-error-for="${field}"]`);
@@ -118,6 +127,8 @@ const { t } = Astro.props;
         return;
       }
       setState({ loading: true });
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
       try {
         const response = await fetch(endpoint, {
           method: "POST",
@@ -125,6 +136,7 @@ const { t } = Astro.props;
             "Content-Type": "application/json",
             Accept: "application/json",
           },
+          signal: controller.signal,
           body: JSON.stringify({
             name: result.name,
             email: result.email,
@@ -139,6 +151,8 @@ const { t } = Astro.props;
         form.reset();
       } catch {
         setState({ error: true });
+      } finally {
+        clearTimeout(timer);
       }
     };
 

@@ -20,7 +20,13 @@ packages/tcs-shared/
 | `--tcs-ice` | glacier blue | sandstone amber `#e08a4e` |
 | `--tcs-snow` / mist | cool slate snow | warmer chalk surfaces |
 
-Fonts: Estedad (FA/AR) under `public/fonts/estedad/`; Latin Syne + Figtree.
+Fonts:
+
+- FA/AR headings: Lalezar, `public/fonts/lalezar/Lalezar-Regular.woff2` (`--tcs-font-fa-display`). It has a single weight, so headings use `font-weight: 400`. The file is Google Fonts v1.004 with an empty U+200C (ZWNJ) glyph added.
+- FA/AR body and UI: Vazirmatn, `public/fonts/vazirmatn/Vazirmatn-Variable.woff2` (`--tcs-font-fa`)
+- Vazirmatn is variable (`wght` 100–900). Both are self-hosted and under the SIL Open Font License; each folder carries its `OFL.txt`.
+- FA/AR pages preload both files and load no third-party fonts. Never add letter-spacing to FA/AR text.
+- Latin pair: Syne (display) + Figtree (UI), loaded on LTR pages only.
 
 ## Mother link
 
